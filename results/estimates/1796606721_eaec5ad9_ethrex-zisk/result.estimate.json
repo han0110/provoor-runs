@@ -10763,6 +10763,270 @@
       },
       "peak_heap_bytes": 36951752,
       "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140976_6a59b71d666d8d68d620961fb9d3b8347b0c4e1352fafb110dd1f39e5676a5ec": {
+      "cost": {
+        "base": 285212672,
+        "main": 40609190652,
+        "memory": 6166970243,
+        "opcode": 6060218352,
+        "precompile": 3847761282
+      },
+      "peak_heap_bytes": 35313904,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140977_70d7752e8a71f90f142362e4f14ee48da1eded1e7d443d3389a9ad0ee1a8435e": {
+      "cost": {
+        "base": 285212672,
+        "main": 40765232562,
+        "memory": 6127550205,
+        "opcode": 6081112284,
+        "precompile": 3760997940
+      },
+      "peak_heap_bytes": 38834416,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140978_e48d6928364e58dd0516c29048e3b5dad73bc24abaa87623611093d6edd7cfad": {
+      "cost": {
+        "base": 285212672,
+        "main": 38100395124,
+        "memory": 5477934791,
+        "opcode": 5465826370,
+        "precompile": 2549663518
+      },
+      "peak_heap_bytes": 22624616,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140979_cb9da261e064befab1e4053a633493d514b8788b227fc1d3826749ae31d654d0": {
+      "cost": {
+        "base": 285212672,
+        "main": 40212547946,
+        "memory": 5889386523,
+        "opcode": 5825246190,
+        "precompile": 3192480522
+      },
+      "peak_heap_bytes": 28425704,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140980_c0fa579cc813ad99292b704e077d35e7e1878f90a98ff1959075fc968043b85a": {
+      "cost": {
+        "base": 285212672,
+        "main": 38444203290,
+        "memory": 5637159403,
+        "opcode": 5543413972,
+        "precompile": 2928532684
+      },
+      "peak_heap_bytes": 25554440,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140981_8663ee780d6c8c7c2285721c6de58f800902e0853ee453e009bb57d90c1890a4": {
+      "cost": {
+        "base": 285212672,
+        "main": 38915849876,
+        "memory": 5773964168,
+        "opcode": 5629134884,
+        "precompile": 3169859693
+      },
+      "peak_heap_bytes": 26625552,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140982_835275d5f74b015b44dd29b4308efb1da406f857112202567db986caa1dd2036": {
+      "cost": {
+        "base": 285212672,
+        "main": 42573509186,
+        "memory": 6400159063,
+        "opcode": 6320847353,
+        "precompile": 3760225586
+      },
+      "peak_heap_bytes": 36581704,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140983_49bab344e14b9a67f26af4fd3d316f9973e0ef34bc29355d60d6a96b264a3c4e": {
+      "cost": {
+        "base": 285212672,
+        "main": 39438216244,
+        "memory": 5936731729,
+        "opcode": 5772750843,
+        "precompile": 3470084223
+      },
+      "peak_heap_bytes": 30825440,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140984_cb160acfdcebc84c8d5d7d083263de3bf686a42168a5e8030ad320ffb80e7f08": {
+      "cost": {
+        "base": 285212672,
+        "main": 37414066408,
+        "memory": 5502477334,
+        "opcode": 5409559787,
+        "precompile": 2882365129
+      },
+      "peak_heap_bytes": 24599696,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140985_2a2ee3de621005716c9650cb5878a74b3c73a92dc2aec8840d6547702c27d471": {
+      "cost": {
+        "base": 285212672,
+        "main": 39922039258,
+        "memory": 5763154434,
+        "opcode": 5734481169,
+        "precompile": 2818218686
+      },
+      "peak_heap_bytes": 24282096,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140986_1a6cc9927c585c6816bf165e969df62dfd1d30079b469ae77cfb16981ed7ad1f": {
+      "cost": {
+        "base": 285212672,
+        "main": 37523116596,
+        "memory": 5586315054,
+        "opcode": 5540891678,
+        "precompile": 3424405567
+      },
+      "peak_heap_bytes": 33619992,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140987_abd0f9a7b7a7d757491af798184900434fcc4e3f620f77e90c0768a98b51a35e": {
+      "cost": {
+        "base": 285212672,
+        "main": 39743995470,
+        "memory": 5869573055,
+        "opcode": 5820850445,
+        "precompile": 3289902741
+      },
+      "peak_heap_bytes": 30474360,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140988_a2019fede0ba7dde84355043af90a84078fe167fab882987862f43211d918215": {
+      "cost": {
+        "base": 285212672,
+        "main": 38424697966,
+        "memory": 5626420572,
+        "opcode": 5538607886,
+        "precompile": 2830817710
+      },
+      "peak_heap_bytes": 24605160,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140989_53e09fcf0a380177d4405911b09a3f31b9751fc5665e2656e96dc435988dabbd": {
+      "cost": {
+        "base": 285212672,
+        "main": 39435120274,
+        "memory": 5927101412,
+        "opcode": 5783845904,
+        "precompile": 3501547571
+      },
+      "peak_heap_bytes": 31219008,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140990_be2f8273bba92d007c8bf717b63ff61901d7336b4e5769c3f853cc8c798bde52": {
+      "cost": {
+        "base": 285212672,
+        "main": 37518157526,
+        "memory": 5418030975,
+        "opcode": 5337969810,
+        "precompile": 2446727295
+      },
+      "peak_heap_bytes": 18344880,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140991_9c8c7125ae905c5b1a655b1803aa4e69e74bfc1aeac5fd5456f82fc292d9df9e": {
+      "cost": {
+        "base": 285212672,
+        "main": 39700952962,
+        "memory": 5883734010,
+        "opcode": 5813626464,
+        "precompile": 3152373708
+      },
+      "peak_heap_bytes": 26808576,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140992_10b88a729c082c84ceb7071859744c556946900ae4a2e891c1ca6bd8dc1ca1ee": {
+      "cost": {
+        "base": 285212672,
+        "main": 39332210752,
+        "memory": 5779891262,
+        "opcode": 5758861392,
+        "precompile": 3070980610
+      },
+      "peak_heap_bytes": 29843688,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140993_ad4b968877af6627d222723b1672e96dd4b5425925cb842553cc80fe6911bd34": {
+      "cost": {
+        "base": 285212672,
+        "main": 40497495296,
+        "memory": 5910142926,
+        "opcode": 5848722950,
+        "precompile": 2946971768
+      },
+      "peak_heap_bytes": 26393072,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140994_91bb8e2e3290962ba197ab2acad86fae6be162de155b1fd348231d3118ec35a0": {
+      "cost": {
+        "base": 285212672,
+        "main": 37422582852,
+        "memory": 5513998322,
+        "opcode": 5463912705,
+        "precompile": 2973182382
+      },
+      "peak_heap_bytes": 27092712,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140995_295894a806ea3b15de7eb53393af7a5bfebdc82f026bc8c97494cd497d413c0e": {
+      "cost": {
+        "base": 285212672,
+        "main": 41515996762,
+        "memory": 6180442852,
+        "opcode": 6063275963,
+        "precompile": 3437318826
+      },
+      "peak_heap_bytes": 30936800,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140996_d76dccb4438b568c05288b77d7452b9b5e47f43be6c5bc148fc1c2ab5bef0517": {
+      "cost": {
+        "base": 285212672,
+        "main": 36799127034,
+        "memory": 5483791336,
+        "opcode": 5319052895,
+        "precompile": 2981263899
+      },
+      "peak_heap_bytes": 25188560,
+      "peak_stack_bytes": 64176
+    },
+    "witness-generator-spec-cli::block_12140997_ddc500c99a9b7c832c77d415055c15e2622d6df4da6c007eb43aabe51254dd05": {
+      "cost": {
+        "base": 285212672,
+        "main": 37680175306,
+        "memory": 5420325499,
+        "opcode": 5379595661,
+        "precompile": 2474937304
+      },
+      "peak_heap_bytes": 20985016,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140998_b1fc5e6605b7f25f0d29d508430cbef237c88f07dcb41267484dfe0fd55146d8": {
+      "cost": {
+        "base": 285212672,
+        "main": 39927191892,
+        "memory": 5770008368,
+        "opcode": 5866662098,
+        "precompile": 2846834534
+      },
+      "peak_heap_bytes": 26432096,
+      "peak_stack_bytes": 65840
+    },
+    "witness-generator-spec-cli::block_12140999_3b43b464647271017a735753f53bf6fbd664da7759eb67a896a103db2ff43feb": {
+      "cost": {
+        "base": 285212672,
+        "main": 43872852300,
+        "memory": 6397261090,
+        "opcode": 6455588228,
+        "precompile": 3345489624
+      },
+      "peak_heap_bytes": 31714704,
+      "peak_stack_bytes": 65840
     }
   }
 }
