@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":1,"error":{"code":-32000,"message":"waiting for job 804d57c8-b6c8-498e-98d2-d4ea0dfdcf37: the cluster job failed with an execution error, Task execution failed on worker WorkerId(worker_1…): Failed to generate proof"}}

@@ -1,6 +1,56 @@
 {
-  "generated": 1795872041,
+  "generated": 1796621385,
   "entries": [
+    {
+      "estimate_id": "1795857929_793535ac_ethrex-openvm",
+      "timestamp": 1795857929,
+      "suite_hash": "5b2f548ef266887a",
+      "instance": {
+        "id": "ethrex-openvm",
+        "client": "provoor"
+      },
+      "metadata": {
+        "stateless_validator": "ethrex",
+        "stateless_validator_version": "v30.0.1",
+        "zkvm": "openvm",
+        "zkvm_version": "v2.1.0-preview"
+      },
+      "image": "ghcr.io/eth-act/ere/ere-server-openvm:0.19.4",
+      "tests": {
+        "tests_passed": 1000,
+        "tests_failed": 0
+      },
+      "cost": {
+        "precompile": 2319215990677,
+        "rv64": 24333558562274,
+        "system": 4165803644194
+      }
+    },
+    {
+      "estimate_id": "1795853807_2975f560_reth-openvm",
+      "timestamp": 1795853807,
+      "suite_hash": "5b2f548ef266887a",
+      "instance": {
+        "id": "reth-openvm",
+        "client": "provoor"
+      },
+      "metadata": {
+        "stateless_validator": "reth",
+        "stateless_validator_version": "v0.1.0-rc.6",
+        "zkvm": "openvm",
+        "zkvm_version": "v2.1.0-preview"
+      },
+      "image": "ghcr.io/eth-act/ere/ere-server-openvm:0.19.4",
+      "tests": {
+        "tests_passed": 1000,
+        "tests_failed": 0
+      },
+      "cost": {
+        "precompile": 2315662954820,
+        "rv64": 22212764349854,
+        "system": 3223986771516
+      }
+    },
     {
       "estimate_id": "1794923000_91ff708d_ethrex-openvm",
       "timestamp": 1794923000,

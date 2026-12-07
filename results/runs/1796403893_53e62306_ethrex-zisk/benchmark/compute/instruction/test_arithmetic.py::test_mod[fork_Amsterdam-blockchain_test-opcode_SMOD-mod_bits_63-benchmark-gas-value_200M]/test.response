@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":1,"error":{"code":-32000,"message":"waiting for job b01f94de-4329-4da4-9e05-b3892d32f0e6: the cluster job failed with an execution error, Worker WorkerId(worker_1…) connection dropped"}}
