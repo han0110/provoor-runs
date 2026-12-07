@@ -1,0 +1,3145 @@
+{
+  "timestamp": 1796403893,
+  "suite_hash": "0ba85cee107097e4",
+  "instance": {
+    "id": "ethrex-zisk",
+    "client": "provoor"
+  },
+  "metadata": {
+    "labels": {
+      "stateless_validator": "ethrex",
+      "stateless_validator_version": "v33.0.0-rc.1",
+      "zkvm": "zisk",
+      "zkvm_version": "v1.4.0-alpha"
+    }
+  },
+  "zkvm": "zisk",
+  "image": "ghcr.io/eth-act/ere/ere-server-zisk:0.20.2",
+  "image_sha256": "sha256:7fac72f2f14a2096e05cd52b3503acb6b564c6b9434a5c203832da86d5d3fdb7",
+  "command": [
+    "provoor",
+    "profile",
+    "results/runs/1796403893_53e62306_ethrex-zisk",
+    "--ere-tag",
+    "0.20.2",
+    "--elf",
+    "https://github.com/eth-act/ere-guests/releases/download/v0.20.2/stateless-validator-ethrex-zisk-v1.4.0-alpha.elf"
+  ],
+  "elf_url": "https://github.com/eth-act/ere-guests/releases/download/v0.20.2/stateless-validator-ethrex-zisk-v1.4.0-alpha.elf",
+  "elf_sha256": "3ab89a4b64ef3b91f9c02937a5e133b8a26ba8a3009b1e52a9b126f273036502",
+  "tests": {
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_deploy_then_interact[fork_Amsterdam-blockchain_test-greedy_fill-independent_pairs-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 121509077088,
+        "memory": 24702255807,
+        "opcode": 14129415661,
+        "precompile": 112801024932
+      },
+      "peak_heap_bytes": 741816,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_deploy_then_interact[fork_Amsterdam-blockchain_test-greedy_fill-single_contract-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 124115556406,
+        "memory": 25231439689,
+        "opcode": 14426497406,
+        "precompile": 115255271964
+      },
+      "peak_heap_bytes": 459392,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_deploy_then_interact[fork_Amsterdam-blockchain_test-half_max_txs-independent_pairs-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 64481404362,
+        "memory": 13152745585,
+        "opcode": 7697513812,
+        "precompile": 58653698675
+      },
+      "peak_heap_bytes": 10525504,
+      "peak_stack_bytes": 57520
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_deploy_then_interact[fork_Amsterdam-blockchain_test-half_max_txs-single_contract-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 75930486306,
+        "memory": 15910485100,
+        "opcode": 10049309991,
+        "precompile": 62998157752
+      },
+      "peak_heap_bytes": 65947728,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_deploy_then_interact[fork_Amsterdam-blockchain_test-max_txs-independent_pairs-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 4495589682,
+        "memory": 1007851191,
+        "opcode": 935747437,
+        "precompile": 1657211569
+      },
+      "peak_heap_bytes": 20771176,
+      "peak_stack_bytes": 57520
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_deploy_then_interact[fork_Amsterdam-blockchain_test-max_txs-single_contract-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 27921499244,
+        "memory": 6633025516,
+        "opcode": 5732069794,
+        "precompile": 10739920887
+      },
+      "peak_heap_bytes": 132203224,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_mixed_dependency_graph[fork_Amsterdam-blockchain_test-greedy_fill-group_size_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 124371348938,
+        "memory": 25284251669,
+        "opcode": 14456515483,
+        "precompile": 115486151798
+      },
+      "peak_heap_bytes": 567664,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_mixed_dependency_graph[fork_Amsterdam-blockchain_test-greedy_fill-group_size_2-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 124363397686,
+        "memory": 25282194499,
+        "opcode": 14455187093,
+        "precompile": 115482885478
+      },
+      "peak_heap_bytes": 504824,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_mixed_dependency_graph[fork_Amsterdam-blockchain_test-greedy_fill-group_size_5-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 104323024722,
+        "memory": 21208120460,
+        "opcode": 12126079794,
+        "precompile": 96874385461
+      },
+      "peak_heap_bytes": 438744,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_mixed_dependency_graph[fork_Amsterdam-blockchain_test-half_max_txs-group_size_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 82316425174,
+        "memory": 17327906979,
+        "opcode": 11083204436,
+        "precompile": 65298091622
+      },
+      "peak_heap_bytes": 102857808,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_mixed_dependency_graph[fork_Amsterdam-blockchain_test-half_max_txs-group_size_2-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 79306204522,
+        "memory": 16630360673,
+        "opcode": 10572755577,
+        "precompile": 64210892878
+      },
+      "peak_heap_bytes": 83353056,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_mixed_dependency_graph[fork_Amsterdam-blockchain_test-half_max_txs-group_size_5-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 77357530634,
+        "memory": 16197201347,
+        "opcode": 10257643062,
+        "precompile": 63510386090
+      },
+      "peak_heap_bytes": 72937008,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_mixed_dependency_graph[fork_Amsterdam-blockchain_test-max_txs-group_size_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 40432451778,
+        "memory": 9347859692,
+        "opcode": 7795075955,
+        "precompile": 15100080785
+      },
+      "peak_heap_bytes": 203382080,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_mixed_dependency_graph[fork_Amsterdam-blockchain_test-max_txs-group_size_2-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 34551555114,
+        "memory": 8014492947,
+        "opcode": 6775668109,
+        "precompile": 12999630629
+      },
+      "peak_heap_bytes": 166136312,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_mixed_dependency_graph[fork_Amsterdam-blockchain_test-max_txs-group_size_5-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 30749280246,
+        "memory": 7203618624,
+        "opcode": 6149247761,
+        "precompile": 11678884876
+      },
+      "peak_heap_bytes": 145982288,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_parallel_execution_serial_chain[fork_Amsterdam-blockchain_test-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 124355529328,
+        "memory": 25280337347,
+        "opcode": 14453993194,
+        "precompile": 115479979279
+      },
+      "peak_heap_bytes": 457584,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_prefetch_cold_storage[fork_Amsterdam-blockchain_test-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 43239732542,
+        "memory": 11060355640,
+        "opcode": 11357488626,
+        "precompile": 17395122082
+      },
+      "peak_heap_bytes": 322991288,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_state_root_computation[fork_Amsterdam-blockchain_test-greedy_fill-contract_per_tx-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 18539516148,
+        "memory": 3546354773,
+        "opcode": 4672925832,
+        "precompile": 5291005257
+      },
+      "peak_heap_bytes": 97774952,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_state_root_computation[fork_Amsterdam-blockchain_test-greedy_fill-single_contract-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 20740601584,
+        "memory": 4176333779,
+        "opcode": 5282780313,
+        "precompile": 6335824990
+      },
+      "peak_heap_bytes": 117004576,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_state_root_computation[fork_Amsterdam-blockchain_test-half_max_txs-contract_per_tx-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 26365306436,
+        "memory": 5821478674,
+        "opcode": 5289047290,
+        "precompile": 9440439376
+      },
+      "peak_heap_bytes": 133977752,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_state_root_computation[fork_Amsterdam-blockchain_test-half_max_txs-single_contract-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 24134260182,
+        "memory": 5464672555,
+        "opcode": 5259808139,
+        "precompile": 8735313235
+      },
+      "peak_heap_bytes": 128413328,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_state_root_computation[fork_Amsterdam-blockchain_test-max_txs-contract_per_tx-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 38884773740,
+        "memory": 9117681735,
+        "opcode": 7200228037,
+        "precompile": 14403641814
+      },
+      "peak_heap_bytes": 206814256,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_state_root_computation[fork_Amsterdam-blockchain_test-max_txs-single_contract-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 31414200052,
+        "memory": 7413137285,
+        "opcode": 6379699977,
+        "precompile": 12146383696
+      },
+      "peak_heap_bytes": 162443560,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy[fork_Amsterdam-blockchain_test-fixed_src_dst_False-0 bytes-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 239738127566,
+        "memory": 25929278293,
+        "opcode": 31511810218,
+        "precompile": 4051053753
+      },
+      "peak_heap_bytes": 548320,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy[fork_Amsterdam-blockchain_test-fixed_src_dst_False-0.25x max code size-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 4361596584,
+        "memory": 8065137474,
+        "opcode": 694278735,
+        "precompile": 11139362111
+      },
+      "peak_heap_bytes": 564776,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy[fork_Amsterdam-blockchain_test-fixed_src_dst_False-0.50x max code size-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 2233384026,
+        "memory": 7903486198,
+        "opcode": 367567169,
+        "precompile": 11181767848
+      },
+      "peak_heap_bytes": 581168,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy[fork_Amsterdam-blockchain_test-fixed_src_dst_False-0.75x max code size-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 1518781326,
+        "memory": 7847938913,
+        "opcode": 255144701,
+        "precompile": 11194133865
+      },
+      "peak_heap_bytes": 600296,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy[fork_Amsterdam-blockchain_test-fixed_src_dst_False-max code size-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 1155826506,
+        "memory": 7817410461,
+        "opcode": 195375644,
+        "precompile": 11196295987
+      },
+      "peak_heap_bytes": 613936,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy[fork_Amsterdam-blockchain_test-fixed_src_dst_True-0 bytes-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 174539841446,
+        "memory": 20429113462,
+        "opcode": 24517498630,
+        "precompile": 5467574969
+      },
+      "peak_heap_bytes": 548296,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy[fork_Amsterdam-blockchain_test-fixed_src_dst_True-0.25x max code size-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 1684783040,
+        "memory": 7851760625,
+        "opcode": 331133097,
+        "precompile": 2303375442
+      },
+      "peak_heap_bytes": 564664,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy[fork_Amsterdam-blockchain_test-fixed_src_dst_True-0.50x max code size-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 879605408,
+        "memory": 7794838104,
+        "opcode": 182739555,
+        "precompile": 2286621943
+      },
+      "peak_heap_bytes": 581064,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy[fork_Amsterdam-blockchain_test-fixed_src_dst_True-0.75x max code size-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 609850538,
+        "memory": 7775083265,
+        "opcode": 129300531,
+        "precompile": 2280824631
+      },
+      "peak_heap_bytes": 597456,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy[fork_Amsterdam-blockchain_test-fixed_src_dst_True-max code size-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 474884474,
+        "memory": 7762731705,
+        "opcode": 101772519,
+        "precompile": 2277219819
+      },
+      "peak_heap_bytes": 616576,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy_benchmark[fork_Amsterdam-blockchain_test-code_size_0-mem_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 197046478496,
+        "memory": 22114460061,
+        "opcode": 26787572275,
+        "precompile": 5913795113
+      },
+      "peak_heap_bytes": 548216,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy_benchmark[fork_Amsterdam-blockchain_test-code_size_0-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 197044661090,
+        "memory": 22114318104,
+        "opcode": 26787621688,
+        "precompile": 5913775753
+      },
+      "peak_heap_bytes": 549368,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy_benchmark[fork_Amsterdam-blockchain_test-code_size_0-mem_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 197045538080,
+        "memory": 22114396405,
+        "opcode": 26787741418,
+        "precompile": 5913805898
+      },
+      "peak_heap_bytes": 548568,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy_benchmark[fork_Amsterdam-blockchain_test-code_size_0-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 197045764504,
+        "memory": 22114407009,
+        "opcode": 26787737312,
+        "precompile": 5913799484
+      },
+      "peak_heap_bytes": 548328,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy_benchmark[fork_Amsterdam-blockchain_test-code_size_1024-mem_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 22741042310,
+        "memory": 9438084306,
+        "opcode": 3652094863,
+        "precompile": 2733259108
+      },
+      "peak_heap_bytes": 549304,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy_benchmark[fork_Amsterdam-blockchain_test-code_size_1024-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 22741502412,
+        "memory": 9438223804,
+        "opcode": 3652177094,
+        "precompile": 2733059227
+      },
+      "peak_heap_bytes": 552464,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy_benchmark[fork_Amsterdam-blockchain_test-code_size_1024-mem_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 22741277848,
+        "memory": 9438127968,
+        "opcode": 3652131544,
+        "precompile": 2733282786
+      },
+      "peak_heap_bytes": 549616,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy_benchmark[fork_Amsterdam-blockchain_test-code_size_1024-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 22741259310,
+        "memory": 9466864869,
+        "opcode": 3652133564,
+        "precompile": 2733240432
+      },
+      "peak_heap_bytes": 549384,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy_benchmark[fork_Amsterdam-blockchain_test-code_size_256-mem_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 70757241832,
+        "memory": 13032361729,
+        "opcode": 10376082785,
+        "precompile": 3712589779
+      },
+      "peak_heap_bytes": 551264,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy_benchmark[fork_Amsterdam-blockchain_test-code_size_256-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 70757006976,
+        "memory": 13032269239,
+        "opcode": 11022567456,
+        "precompile": 3712575362
+      },
+      "peak_heap_bytes": 549328,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy_benchmark[fork_Amsterdam-blockchain_test-code_size_256-mem_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 70757452012,
+        "memory": 13032331199,
+        "opcode": 10376163973,
+        "precompile": 3712624036
+      },
+      "peak_heap_bytes": 549840,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy_benchmark[fork_Amsterdam-blockchain_test-code_size_256-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 70757330306,
+        "memory": 13121939437,
+        "opcode": 10376145007,
+        "precompile": 3712551495
+      },
+      "peak_heap_bytes": 548528,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy_benchmark[fork_Amsterdam-blockchain_test-code_size_32-mem_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 183039836846,
+        "memory": 20426962950,
+        "opcode": 25206142483,
+        "precompile": 6556329551
+      },
+      "peak_heap_bytes": 548272,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy_benchmark[fork_Amsterdam-blockchain_test-code_size_32-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 183038499568,
+        "memory": 20426888386,
+        "opcode": 26896839549,
+        "precompile": 6556364487
+      },
+      "peak_heap_bytes": 550600,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy_benchmark[fork_Amsterdam-blockchain_test-code_size_32-mem_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 183039141454,
+        "memory": 20426916730,
+        "opcode": 25206266926,
+        "precompile": 6556344858
+      },
+      "peak_heap_bytes": 548584,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy_benchmark[fork_Amsterdam-blockchain_test-code_size_32-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 183039604780,
+        "memory": 20427017565,
+        "opcode": 25206312937,
+        "precompile": 6556367207
+      },
+      "peak_heap_bytes": 551080,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy_benchmark[fork_Amsterdam-blockchain_test-code_size_max-mem_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 463999940,
+        "memory": 7764960092,
+        "opcode": 99501582,
+        "precompile": 2276841929
+      },
+      "peak_heap_bytes": 613816,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy_benchmark[fork_Amsterdam-blockchain_test-code_size_max-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 464336042,
+        "memory": 7765070691,
+        "opcode": 99567095,
+        "precompile": 2276896207
+      },
+      "peak_heap_bytes": 617632,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy_benchmark[fork_Amsterdam-blockchain_test-code_size_max-mem_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 464136154,
+        "memory": 7764979145,
+        "opcode": 99524450,
+        "precompile": 2276845788
+      },
+      "peak_heap_bytes": 614128,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codecopy_benchmark[fork_Amsterdam-blockchain_test-code_size_max-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 464149236,
+        "memory": 7764988398,
+        "opcode": 99524438,
+        "precompile": 2276879118
+      },
+      "peak_heap_bytes": 613872,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_codesize[fork_Amsterdam-blockchain_test-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 195600728458,
+        "memory": 26736336094,
+        "opcode": 29081549012,
+        "precompile": 10850991083
+      },
+      "peak_heap_bytes": 43654896,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_ext_account_query_cold[fork_Amsterdam-blockchain_test-absent_accounts_False-opcode_BALANCE-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 34365908266,
+        "memory": 9069052644,
+        "opcode": 7060181524,
+        "precompile": 12465187927
+      },
+      "peak_heap_bytes": 287897368,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_ext_account_query_cold[fork_Amsterdam-blockchain_test-absent_accounts_False-opcode_EXTCODEHASH-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 35000765326,
+        "memory": 9199687035,
+        "opcode": 7157313823,
+        "precompile": 12461788013
+      },
+      "peak_heap_bytes": 287904816,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_ext_account_query_cold[fork_Amsterdam-blockchain_test-absent_accounts_False-opcode_EXTCODESIZE-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 33741836850,
+        "memory": 8800616833,
+        "opcode": 6911678572,
+        "precompile": 12192833856
+      },
+      "peak_heap_bytes": 280917744,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_ext_account_query_cold[fork_Amsterdam-blockchain_test-absent_accounts_True-opcode_BALANCE-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 19315981022,
+        "memory": 4163330055,
+        "opcode": 4747755123,
+        "precompile": 6489405051
+      },
+      "peak_heap_bytes": 128062464,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_ext_account_query_cold[fork_Amsterdam-blockchain_test-absent_accounts_True-opcode_EXTCODEHASH-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 19738837266,
+        "memory": 4292772005,
+        "opcode": 4752684606,
+        "precompile": 6507701897
+      },
+      "peak_heap_bytes": 128069400,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_ext_account_query_cold[fork_Amsterdam-blockchain_test-absent_accounts_True-opcode_EXTCODESIZE-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 18896143434,
+        "memory": 4078575003,
+        "opcode": 4643118772,
+        "precompile": 6315230451
+      },
+      "peak_heap_bytes": 125887352,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_extcodecopy_warm[fork_Amsterdam-blockchain_test-copy_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 34591331338,
+        "memory": 4935625532,
+        "opcode": 11444725360,
+        "precompile": 2369973489
+      },
+      "peak_heap_bytes": 554248,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_extcodecopy_warm[fork_Amsterdam-blockchain_test-copy_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 24998377370,
+        "memory": 5816072345,
+        "opcode": 8239560168,
+        "precompile": 5319264305
+      },
+      "peak_heap_bytes": 558928,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_extcodecopy_warm[fork_Amsterdam-blockchain_test-copy_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 32602772354,
+        "memory": 5237298091,
+        "opcode": 10260759153,
+        "precompile": 3494793152
+      },
+      "peak_heap_bytes": 553072,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_extcodecopy_warm[fork_Amsterdam-blockchain_test-copy_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 35780181524,
+        "memory": 5120943963,
+        "opcode": 11311775662,
+        "precompile": 2757171677
+      },
+      "peak_heap_bytes": 552144,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_extcodecopy_warm[fork_Amsterdam-blockchain_test-copy_size_512-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29599987238,
+        "memory": 5570625370,
+        "opcode": 9523542656,
+        "precompile": 4204202530
+      },
+      "peak_heap_bytes": 554160,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_extcodecopy_warm[fork_Amsterdam-blockchain_test-copy_size_max-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 1332917230,
+        "memory": 7648422436,
+        "opcode": 457079899,
+        "precompile": 10951040602
+      },
+      "peak_heap_bytes": 822304,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_selfbalance[fork_Amsterdam-blockchain_test-contract_balance_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 700504370332,
+        "memory": 78918466909,
+        "opcode": 275456388334,
+        "precompile": 53034500534
+      },
+      "peak_heap_bytes": 18305360,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_account_query.py::test_selfbalance[fork_Amsterdam-blockchain_test-contract_balance_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 700504087426,
+        "memory": 78918515171,
+        "opcode": 273485403488,
+        "precompile": 53035742339
+      },
+      "peak_heap_bytes": 18302656,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_arithmetic[fork_Amsterdam-blockchain_test-opcode_ADD--benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 185889514884,
+        "memory": 19596700141,
+        "opcode": 38569971968,
+        "precompile": 4371267108
+      },
+      "peak_heap_bytes": 574016,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_arithmetic[fork_Amsterdam-blockchain_test-opcode_DIV-0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 915197340226,
+        "memory": 54423969218,
+        "opcode": 285672293456,
+        "precompile": 5736636459
+      },
+      "peak_heap_bytes": 574032,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_arithmetic[fork_Amsterdam-blockchain_test-opcode_DIV-1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 917519959240,
+        "memory": 52925501398,
+        "opcode": 305014973711,
+        "precompile": 5736629870
+      },
+      "peak_heap_bytes": 574032,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_arithmetic[fork_Amsterdam-blockchain_test-opcode_EXP--benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 1172619578,
+        "memory": 201906214,
+        "opcode": 190874359,
+        "precompile": 149508064
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_arithmetic[fork_Amsterdam-blockchain_test-opcode_MUL--benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 185891065442,
+        "memory": 16150372849,
+        "opcode": 75136582290,
+        "precompile": 3289092506
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_arithmetic[fork_Amsterdam-blockchain_test-opcode_SDIV-0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 902790961170,
+        "memory": 52649767499,
+        "opcode": 284579849453,
+        "precompile": 5736639181
+      },
+      "peak_heap_bytes": 577120,
+      "peak_stack_bytes": 59360
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_arithmetic[fork_Amsterdam-blockchain_test-opcode_SDIV-1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 1020467860666,
+        "memory": 55184622643,
+        "opcode": 362311038007,
+        "precompile": 5736656139
+      },
+      "peak_heap_bytes": 577160,
+      "peak_stack_bytes": 59360
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_arithmetic[fork_Amsterdam-blockchain_test-opcode_SIGNEXTEND--benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 195189248408,
+        "memory": 17050130205,
+        "opcode": 32432439875,
+        "precompile": 6535982112
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_arithmetic[fork_Amsterdam-blockchain_test-opcode_SUB--benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 181760622962,
+        "memory": 19596704037,
+        "opcode": 42399203334,
+        "precompile": 4371275514
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_11-base_11-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 134990063890,
+        "memory": 552116491,
+        "opcode": 98202323936,
+        "precompile": 144085252
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_11-base_13-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 129528544650,
+        "memory": 550760941,
+        "opcode": 94039650030,
+        "precompile": 144051534
+      },
+      "peak_heap_bytes": 573984,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_11-base_136279841-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 134324775122,
+        "memory": 552093665,
+        "opcode": 100932546725,
+        "precompile": 144039964
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_11-base_3-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 129178424822,
+        "memory": 552108051,
+        "opcode": 93603408771,
+        "precompile": 144068218
+      },
+      "peak_heap_bytes": 573976,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_11-base_5-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 130913868124,
+        "memory": 549423590,
+        "opcode": 94917895211,
+        "precompile": 144090245
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_11-base_7-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 129205836882,
+        "memory": 548061680,
+        "opcode": 93808247936,
+        "precompile": 144075579
+      },
+      "peak_heap_bytes": 573984,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_13-base_11-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 134985585630,
+        "memory": 552116299,
+        "opcode": 98198925940,
+        "precompile": 144081912
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_13-base_13-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 129532262108,
+        "memory": 550769943,
+        "opcode": 94042367747,
+        "precompile": 144069748
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_13-base_136279841-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 134320735574,
+        "memory": 552094894,
+        "opcode": 100929322358,
+        "precompile": 144054284
+      },
+      "peak_heap_bytes": 573984,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_13-base_3-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 129183382466,
+        "memory": 552110234,
+        "opcode": 93607089775,
+        "precompile": 144063348
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_13-base_5-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 130915044574,
+        "memory": 549423857,
+        "opcode": 94918668808,
+        "precompile": 144080294
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_13-base_7-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 129202488944,
+        "memory": 548054529,
+        "opcode": 93805848427,
+        "precompile": 144052763
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_136279841-base_11-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 134985606400,
+        "memory": 552088978,
+        "opcode": 98199157405,
+        "precompile": 144060558
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_136279841-base_13-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 129532194032,
+        "memory": 550752628,
+        "opcode": 94042582504,
+        "precompile": 144075411
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_136279841-base_136279841-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 134321760310,
+        "memory": 552102237,
+        "opcode": 100930099073,
+        "precompile": 144068392
+      },
+      "peak_heap_bytes": 573984,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_136279841-base_3-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 129176105650,
+        "memory": 552086107,
+        "opcode": 93602007304,
+        "precompile": 144049211
+      },
+      "peak_heap_bytes": 573976,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_136279841-base_5-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 130916200192,
+        "memory": 549404965,
+        "opcode": 94919677215,
+        "precompile": 144086266
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_136279841-base_7-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 129203180120,
+        "memory": 548044526,
+        "opcode": 93806496158,
+        "precompile": 144066324
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_3-base_11-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 134985113438,
+        "memory": 552111916,
+        "opcode": 98198741633,
+        "precompile": 144077280
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_3-base_13-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 129528288838,
+        "memory": 550765590,
+        "opcode": 94039361931,
+        "precompile": 144076058
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_3-base_136279841-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 134324129888,
+        "memory": 552121061,
+        "opcode": 100931851615,
+        "precompile": 144065818
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_3-base_3-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 129178757390,
+        "memory": 552120679,
+        "opcode": 93603479862,
+        "precompile": 144060998
+      },
+      "peak_heap_bytes": 573968,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_3-base_5-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 130915206766,
+        "memory": 549413873,
+        "opcode": 94918915553,
+        "precompile": 144057041
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_3-base_7-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 129202638488,
+        "memory": 548058057,
+        "opcode": 93806008294,
+        "precompile": 144068391
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_5-base_11-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 134988826432,
+        "memory": 552096551,
+        "opcode": 98201439051,
+        "precompile": 144043041
+      },
+      "peak_heap_bytes": 573984,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_5-base_13-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 129528866244,
+        "memory": 550756899,
+        "opcode": 94040043379,
+        "precompile": 144046866
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_5-base_136279841-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 134326692038,
+        "memory": 552132987,
+        "opcode": 100933729317,
+        "precompile": 144073386
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_5-base_3-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 129179007002,
+        "memory": 552101931,
+        "opcode": 93603745992,
+        "precompile": 144054305
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_5-base_5-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 130918230940,
+        "memory": 549417856,
+        "opcode": 94920831154,
+        "precompile": 144070576
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_5-base_7-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 129200759144,
+        "memory": 548054467,
+        "opcode": 93804473748,
+        "precompile": 144047277
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_7-base_11-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 134989014168,
+        "memory": 552103786,
+        "opcode": 98201702212,
+        "precompile": 144059434
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_7-base_13-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 129528945356,
+        "memory": 550760002,
+        "opcode": 94039960154,
+        "precompile": 144062517
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_7-base_136279841-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 134316977692,
+        "memory": 552086734,
+        "opcode": 100926475383,
+        "precompile": 144053003
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_7-base_3-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 129178327606,
+        "memory": 552106276,
+        "opcode": 93603285384,
+        "precompile": 144068742
+      },
+      "peak_heap_bytes": 573984,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_7-base_5-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 130920521344,
+        "memory": 549411728,
+        "opcode": 94922496702,
+        "precompile": 144052823
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_7-base_7-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 129198916132,
+        "memory": 548055078,
+        "opcode": 93803151965,
+        "precompile": 144067458
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_mod[fork_Amsterdam-blockchain_test-opcode_MOD-mod_bits_127-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 1065554590320,
+        "memory": 56680150701,
+        "opcode": 432027775850,
+        "precompile": 5738673156
+      },
+      "peak_heap_bytes": 564768,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_mod[fork_Amsterdam-blockchain_test-opcode_MOD-mod_bits_191-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 945424236310,
+        "memory": 57153416267,
+        "opcode": 351690387275,
+        "precompile": 5738625238
+      },
+      "peak_heap_bytes": 567480,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_mod[fork_Amsterdam-blockchain_test-opcode_MOD-mod_bits_255-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 625264461416,
+        "memory": 45684702950,
+        "opcode": 219772923434,
+        "precompile": 5738504180
+      },
+      "peak_heap_bytes": 563920,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_mod[fork_Amsterdam-blockchain_test-opcode_MOD-mod_bits_63-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 692165893302,
+        "memory": 43245422295,
+        "opcode": 245269487971,
+        "precompile": 3294380058
+      },
+      "peak_heap_bytes": 563680,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_mod[fork_Amsterdam-blockchain_test-opcode_SMOD-mod_bits_127-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 1075309963146,
+        "memory": 56584993173,
+        "opcode": 434425376190,
+        "precompile": 5738013778
+      },
+      "peak_heap_bytes": 562944,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_mod[fork_Amsterdam-blockchain_test-opcode_SMOD-mod_bits_191-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 956749132812,
+        "memory": 57778683957,
+        "opcode": 350616475349,
+        "precompile": 5737765416
+      },
+      "peak_heap_bytes": 560304,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_mod[fork_Amsterdam-blockchain_test-opcode_SMOD-mod_bits_255-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 626224733350,
+        "memory": 45922401351,
+        "opcode": 214557364883,
+        "precompile": 5738637590
+      },
+      "peak_heap_bytes": 564488,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_mod[fork_Amsterdam-blockchain_test-opcode_SMOD-mod_bits_63-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 692428061356,
+        "memory": 42858133773,
+        "opcode": 243311761952,
+        "precompile": 3294235681
+      },
+      "peak_heap_bytes": 561784,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_mod_arithmetic[fork_Amsterdam-blockchain_test-opcode_ADDMOD-mod_bits_127-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 685478345080,
+        "memory": 46516840616,
+        "opcode": 265535162693,
+        "precompile": 3291953818
+      },
+      "peak_heap_bytes": 507344,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_mod_arithmetic[fork_Amsterdam-blockchain_test-opcode_ADDMOD-mod_bits_191-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 614073005964,
+        "memory": 46998069010,
+        "opcode": 217918959035,
+        "precompile": 3291994925
+      },
+      "peak_heap_bytes": 508600,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_mod_arithmetic[fork_Amsterdam-blockchain_test-opcode_ADDMOD-mod_bits_255-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 435076104736,
+        "memory": 40465530754,
+        "opcode": 145024061210,
+        "precompile": 3291915997
+      },
+      "peak_heap_bytes": 507336,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_mod_arithmetic[fork_Amsterdam-blockchain_test-opcode_ADDMOD-mod_bits_63-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 514101101314,
+        "memory": 40260802376,
+        "opcode": 172533031331,
+        "precompile": 1895331121
+      },
+      "peak_heap_bytes": 507296,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_mod_arithmetic[fork_Amsterdam-blockchain_test-opcode_MULMOD-mod_bits_127-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 222961084550,
+        "memory": 40594882699,
+        "opcode": 49543751172,
+        "precompile": 15604937459
+      },
+      "peak_heap_bytes": 507360,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_mod_arithmetic[fork_Amsterdam-blockchain_test-opcode_MULMOD-mod_bits_191-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 222959774676,
+        "memory": 40594639862,
+        "opcode": 54335758803,
+        "precompile": 15604852233
+      },
+      "peak_heap_bytes": 507344,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_mod_arithmetic[fork_Amsterdam-blockchain_test-opcode_MULMOD-mod_bits_255-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 222958747522,
+        "memory": 40594523053,
+        "opcode": 57411842591,
+        "precompile": 15604857101
+      },
+      "peak_heap_bytes": 510056,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_arithmetic.py::test_mod_arithmetic[fork_Amsterdam-blockchain_test-opcode_MULMOD-mod_bits_63-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 222977374244,
+        "memory": 40601356585,
+        "opcode": 46696159883,
+        "precompile": 15611810168
+      },
+      "peak_heap_bytes": 558488,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_bitwise.py::test_bitwise[fork_Amsterdam-blockchain_test-opcode_AND--benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 161116106994,
+        "memory": 19596703254,
+        "opcode": 31843862963,
+        "precompile": 4371276667
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_bitwise.py::test_bitwise[fork_Amsterdam-blockchain_test-opcode_BYTE--benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 187957746162,
+        "memory": 21395197635,
+        "opcode": 30812351023,
+        "precompile": 11963358406
+      },
+      "peak_heap_bytes": 574024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_bitwise.py::test_bitwise[fork_Amsterdam-blockchain_test-opcode_OR--benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 161116109536,
+        "memory": 19596699781,
+        "opcode": 31843856775,
+        "precompile": 4371283714
+      },
+      "peak_heap_bytes": 574040,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_bitwise.py::test_bitwise[fork_Amsterdam-blockchain_test-opcode_SAR--benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 214796171932,
+        "memory": 19597090853,
+        "opcode": 59315572776,
+        "precompile": 4371354129
+      },
+      "peak_heap_bytes": 573984,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_bitwise.py::test_bitwise[fork_Amsterdam-blockchain_test-opcode_SHL--benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 206538208598,
+        "memory": 19597074290,
+        "opcode": 28293198591,
+        "precompile": 4371293761
+      },
+      "peak_heap_bytes": 573968,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_bitwise.py::test_bitwise[fork_Amsterdam-blockchain_test-opcode_SHR--benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 206538195702,
+        "memory": 19597098626,
+        "opcode": 28284616111,
+        "precompile": 4371367780
+      },
+      "peak_heap_bytes": 573992,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_bitwise.py::test_bitwise[fork_Amsterdam-blockchain_test-opcode_XOR--benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 161116389404,
+        "memory": 19596804030,
+        "opcode": 31843892183,
+        "precompile": 4371330875
+      },
+      "peak_heap_bytes": 576712,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_bitwise.py::test_clz_diff[fork_Amsterdam-blockchain_test-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 129212665438,
+        "memory": 21039867757,
+        "opcode": 27537103531,
+        "precompile": 2484410803
+      },
+      "peak_heap_bytes": 548168,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_bitwise.py::test_clz_same[fork_Amsterdam-blockchain_test-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 94228655736,
+        "memory": 10166383592,
+        "opcode": 13381052832,
+        "precompile": 3955882571
+      },
+      "peak_heap_bytes": 548224,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_bitwise.py::test_not_op[fork_Amsterdam-blockchain_test-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 152866283392,
+        "memory": 16933361182,
+        "opcode": 36139651852,
+        "precompile": 39562776
+      },
+      "peak_heap_bytes": 548248,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_bitwise.py::test_shifts[fork_Amsterdam-blockchain_test-opcode_SAR-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 210670983704,
+        "memory": 19597291232,
+        "opcode": 48426406933,
+        "precompile": 4369733601
+      },
+      "peak_heap_bytes": 564768,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_bitwise.py::test_shifts[fork_Amsterdam-blockchain_test-opcode_SHR-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 206541921468,
+        "memory": 19597303263,
+        "opcode": 33551604466,
+        "precompile": 4369665976
+      },
+      "peak_heap_bytes": 564768,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_bitwise.py::test_shifts_beyond_word_size[fork_Amsterdam-blockchain_test-unrepresentable as a bit index-opcode_SAR-initial_value_115792089237316195423570985008687907853269984665640564039457584007913129639935-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 187880792382,
+        "memory": 41250533406,
+        "opcode": 29961543317,
+        "precompile": 41120939
+      },
+      "peak_heap_bytes": 548152,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_bitwise.py::test_shifts_beyond_word_size[fork_Amsterdam-blockchain_test-unrepresentable as a bit index-opcode_SAR-initial_value_57896044618658097711785492504343953926634992332820282019728792003956564819967-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 187880799512,
+        "memory": 41250548635,
+        "opcode": 29961543404,
+        "precompile": 41174782
+      },
+      "peak_heap_bytes": 548200,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_bitwise.py::test_shifts_beyond_word_size[fork_Amsterdam-blockchain_test-unrepresentable as a bit index-opcode_SHL-initial_value_115792089237316195423570985008687907853269984665640564039457584007913129639935-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 183755770624,
+        "memory": 40884708590,
+        "opcode": 28131786316,
+        "precompile": 41278084
+      },
+      "peak_heap_bytes": 550928,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_bitwise.py::test_shifts_beyond_word_size[fork_Amsterdam-blockchain_test-unrepresentable as a bit index-opcode_SHR-initial_value_115792089237316195423570985008687907853269984665640564039457584007913129639935-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 183755882348,
+        "memory": 40884721400,
+        "opcode": 28131800798,
+        "precompile": 41327387
+      },
+      "peak_heap_bytes": 551432,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_bitwise.py::test_shifts_beyond_word_size[fork_Amsterdam-blockchain_test-word size-opcode_SAR-initial_value_115792089237316195423570985008687907853269984665640564039457584007913129639935-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 187881081178,
+        "memory": 41250657254,
+        "opcode": 28131785684,
+        "precompile": 41243403
+      },
+      "peak_heap_bytes": 550944,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_bitwise.py::test_shifts_beyond_word_size[fork_Amsterdam-blockchain_test-word size-opcode_SAR-initial_value_57896044618658097711785492504343953926634992332820282019728792003956564819967-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 187881090168,
+        "memory": 41250661793,
+        "opcode": 28131792494,
+        "precompile": 41243383
+      },
+      "peak_heap_bytes": 550936,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_bitwise.py::test_shifts_beyond_word_size[fork_Amsterdam-blockchain_test-word size-opcode_SHL-initial_value_115792089237316195423570985008687907853269984665640564039457584007913129639935-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 183755627094,
+        "memory": 40884638218,
+        "opcode": 26301990077,
+        "precompile": 41226104
+      },
+      "peak_heap_bytes": 549464,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_bitwise.py::test_shifts_beyond_word_size[fork_Amsterdam-blockchain_test-word size-opcode_SHR-initial_value_115792089237316195423570985008687907853269984665640564039457584007913129639935-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 183755458950,
+        "memory": 40884590565,
+        "opcode": 26301972522,
+        "precompile": 41163030
+      },
+      "peak_heap_bytes": 548224,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_block_context.py::test_block_context_ops[fork_Amsterdam-blockchain_test-opcode_BASEFEE-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 219030604532,
+        "memory": 29839694613,
+        "opcode": 27924877607,
+        "precompile": 1568602356
+      },
+      "peak_heap_bytes": 43453248,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_block_context.py::test_block_context_ops[fork_Amsterdam-blockchain_test-opcode_BLOBBASEFEE-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 219030781480,
+        "memory": 29837607283,
+        "opcode": 27915157520,
+        "precompile": 1561321303
+      },
+      "peak_heap_bytes": 43455992,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_block_context.py::test_block_context_ops[fork_Amsterdam-blockchain_test-opcode_CHAINID-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 219030612468,
+        "memory": 29844188355,
+        "opcode": 27935039099,
+        "precompile": 1563897031
+      },
+      "peak_heap_bytes": 43453296,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_block_context.py::test_block_context_ops[fork_Amsterdam-blockchain_test-opcode_COINBASE-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 236622641082,
+        "memory": 38269351384,
+        "opcode": 53929939349,
+        "precompile": 1565165589
+      },
+      "peak_heap_bytes": 43453312,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_block_context.py::test_block_context_ops[fork_Amsterdam-blockchain_test-opcode_GASLIMIT-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 195575047500,
+        "memory": 26728001008,
+        "opcode": 29064980782,
+        "precompile": 10831455956
+      },
+      "peak_heap_bytes": 43457224,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_block_context.py::test_block_context_ops[fork_Amsterdam-blockchain_test-opcode_NUMBER-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 195574877248,
+        "memory": 26718216935,
+        "opcode": 29044636026,
+        "precompile": 10833759406
+      },
+      "peak_heap_bytes": 43455984,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_block_context.py::test_block_context_ops[fork_Amsterdam-blockchain_test-opcode_PREVRANDAO-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 899256052684,
+        "memory": 195656562932,
+        "opcode": 112296065215,
+        "precompile": 1562564284
+      },
+      "peak_heap_bytes": 43456000,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_block_context.py::test_block_context_ops[fork_Amsterdam-blockchain_test-opcode_TIMESTAMP-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 195574849658,
+        "memory": 26720972234,
+        "opcode": 29064953371,
+        "precompile": 10835184502
+      },
+      "peak_heap_bytes": 43455976,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_block_context.py::test_blockhash[fork_Amsterdam-blockchain_test-block_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 193309195128,
+        "memory": 27112170011,
+        "opcode": 44827099154,
+        "precompile": 7054986157
+      },
+      "peak_heap_bytes": 7935312,
+      "peak_stack_bytes": 57520
+    },
+    "benchmark/compute/instruction/test_block_context.py::test_blockhash[fork_Amsterdam-blockchain_test-block_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 170671269296,
+        "memory": 25407008156,
+        "opcode": 42095770395,
+        "precompile": 6873199599
+      },
+      "peak_heap_bytes": 4557552,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_block_context.py::test_blockhash[fork_Amsterdam-blockchain_test-current_block-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 51158855336,
+        "memory": 7772925231,
+        "opcode": 6239878201,
+        "precompile": 1876946148
+      },
+      "peak_heap_bytes": 4554832,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_block_context.py::test_blockhash[fork_Amsterdam-blockchain_test-genesis-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 51694465214,
+        "memory": 7124725939,
+        "opcode": 5442309098,
+        "precompile": 1876618926
+      },
+      "peak_heap_bytes": 4548864,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_block_context.py::test_blockhash[fork_Amsterdam-blockchain_test-random-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 1042818858,
+        "memory": 168461234,
+        "opcode": 194297949,
+        "precompile": 249126781
+      },
+      "peak_heap_bytes": 4031072,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_block_context.py::test_slotnum[fork_Amsterdam-blockchain_test-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 219030781294,
+        "memory": 29836648159,
+        "opcode": 27914724983,
+        "precompile": 1563997473
+      },
+      "peak_heap_bytes": 43454536,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_call_frame_context_ops[fork_Amsterdam-blockchain_test-opcode_ADDRESS-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 600191245210,
+        "memory": 112980698115,
+        "opcode": 122685107820,
+        "precompile": 1564879008
+      },
+      "peak_heap_bytes": 43453296,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_call_frame_context_ops[fork_Amsterdam-blockchain_test-opcode_CALLER-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 600191239692,
+        "memory": 112972628409,
+        "opcode": 122695268217,
+        "precompile": 1560167087
+      },
+      "peak_heap_bytes": 43453312,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_call[fork_Amsterdam-blockchain_test-calldata_size_0-non_zero_data_False-fixed_src_dst_False-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 192517350782,
+        "memory": 22144833473,
+        "opcode": 27804528965,
+        "precompile": 4742392720
+      },
+      "peak_heap_bytes": 1438392,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_call[fork_Amsterdam-blockchain_test-calldata_size_0-non_zero_data_False-fixed_src_dst_True-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 198430263812,
+        "memory": 22464392156,
+        "opcode": 26763014988,
+        "precompile": 5422689420
+      },
+      "peak_heap_bytes": 1537784,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_call[fork_Amsterdam-blockchain_test-calldata_size_1024-non_zero_data_False-fixed_src_dst_False-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 38749788332,
+        "memory": 8086411285,
+        "opcode": 6441949402,
+        "precompile": 2312232649
+      },
+      "peak_heap_bytes": 897232,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_call[fork_Amsterdam-blockchain_test-calldata_size_1024-non_zero_data_False-fixed_src_dst_True-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 24200696592,
+        "memory": 6750947153,
+        "opcode": 3709710525,
+        "precompile": 1818944854
+      },
+      "peak_heap_bytes": 847600,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_call[fork_Amsterdam-blockchain_test-calldata_size_1024-non_zero_data_True-fixed_src_dst_False-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 41750029650,
+        "memory": 10671508417,
+        "opcode": 7213958193,
+        "precompile": 3265285919
+      },
+      "peak_heap_bytes": 1239512,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_call[fork_Amsterdam-blockchain_test-calldata_size_1024-non_zero_data_True-fixed_src_dst_True-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 26151243686,
+        "memory": 9513535194,
+        "opcode": 4301130591,
+        "precompile": 2752905854
+      },
+      "peak_heap_bytes": 1197832,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_call[fork_Amsterdam-blockchain_test-calldata_size_256-non_zero_data_False-fixed_src_dst_False-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 99247728716,
+        "memory": 13206853510,
+        "opcode": 14003265290,
+        "precompile": 4011708573
+      },
+      "peak_heap_bytes": 1073912,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_call[fork_Amsterdam-blockchain_test-calldata_size_256-non_zero_data_False-fixed_src_dst_True-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 72422020820,
+        "memory": 10627147509,
+        "opcode": 8943351963,
+        "precompile": 3003652930
+      },
+      "peak_heap_bytes": 1001648,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_call[fork_Amsterdam-blockchain_test-calldata_size_256-non_zero_data_True-fixed_src_dst_False-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 108434830994,
+        "memory": 15364315824,
+        "opcode": 14995465303,
+        "precompile": 4772804839
+      },
+      "peak_heap_bytes": 1166104,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_call[fork_Amsterdam-blockchain_test-calldata_size_256-non_zero_data_True-fixed_src_dst_True-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 79778305196,
+        "memory": 13163544224,
+        "opcode": 9960224103,
+        "precompile": 3641152059
+      },
+      "peak_heap_bytes": 1094016,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_call[fork_Amsterdam-blockchain_test-calldata_size_32-non_zero_data_False-fixed_src_dst_False-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 182479907902,
+        "memory": 20252241631,
+        "opcode": 25197486745,
+        "precompile": 6484851391
+      },
+      "peak_heap_bytes": 1336048,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_call[fork_Amsterdam-blockchain_test-calldata_size_32-non_zero_data_False-fixed_src_dst_True-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 173631616094,
+        "memory": 18758995521,
+        "opcode": 20530067883,
+        "precompile": 5724346553
+      },
+      "peak_heap_bytes": 1333368,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_call[fork_Amsterdam-blockchain_test-calldata_size_32-non_zero_data_True-fixed_src_dst_False-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 203149515270,
+        "memory": 22029025618,
+        "opcode": 25962830274,
+        "precompile": 7197414680
+      },
+      "peak_heap_bytes": 1371832,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_call[fork_Amsterdam-blockchain_test-calldata_size_32-non_zero_data_True-fixed_src_dst_True-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 199275657124,
+        "memory": 21293710286,
+        "opcode": 21378831940,
+        "precompile": 6129271107
+      },
+      "peak_heap_bytes": 1387960,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_0-fixed_src_dst_False-mem_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 192385971542,
+        "memory": 22099216452,
+        "opcode": 27786845772,
+        "precompile": 4701674724
+      },
+      "peak_heap_bytes": 548328,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_0-fixed_src_dst_False-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 192385973836,
+        "memory": 22099219226,
+        "opcode": 27786972140,
+        "precompile": 4701711746
+      },
+      "peak_heap_bytes": 548336,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_0-fixed_src_dst_False-mem_size_10240-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 192386206460,
+        "memory": 22099308543,
+        "opcode": 27787007315,
+        "precompile": 4701480423
+      },
+      "peak_heap_bytes": 551440,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_0-fixed_src_dst_False-mem_size_1048576-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 192386137702,
+        "memory": 22099255293,
+        "opcode": 27786991599,
+        "precompile": 4701754743
+      },
+      "peak_heap_bytes": 549568,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_0-fixed_src_dst_False-mem_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 192385974394,
+        "memory": 22099221040,
+        "opcode": 27786980870,
+        "precompile": 4701674655
+      },
+      "peak_heap_bytes": 548264,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_0-fixed_src_dst_False-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 192385975820,
+        "memory": 22099217871,
+        "opcode": 27786971112,
+        "precompile": 4701703070
+      },
+      "peak_heap_bytes": 548320,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_0-fixed_src_dst_True-mem_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 198282329828,
+        "memory": 22411930739,
+        "opcode": 26741818815,
+        "precompile": 5379748650
+      },
+      "peak_heap_bytes": 548296,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_0-fixed_src_dst_True-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 198282490656,
+        "memory": 22411976995,
+        "opcode": 26741890570,
+        "precompile": 5379783078
+      },
+      "peak_heap_bytes": 549560,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_0-fixed_src_dst_True-mem_size_10240-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 198282358100,
+        "memory": 22411945081,
+        "opcode": 26741889392,
+        "precompile": 5379763374
+      },
+      "peak_heap_bytes": 548304,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_0-fixed_src_dst_True-mem_size_1048576-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 198282526616,
+        "memory": 22412030859,
+        "opcode": 26741897093,
+        "precompile": 5379780603
+      },
+      "peak_heap_bytes": 551024,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_0-fixed_src_dst_True-mem_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 198282339748,
+        "memory": 22411939469,
+        "opcode": 26741875284,
+        "precompile": 5379743128
+      },
+      "peak_heap_bytes": 548312,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_0-fixed_src_dst_True-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 198282617694,
+        "memory": 22412045703,
+        "opcode": 26741923279,
+        "precompile": 5379568721
+      },
+      "peak_heap_bytes": 551424,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_1024-fixed_src_dst_False-mem_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 40429737108,
+        "memory": 10624583041,
+        "opcode": 6809331547,
+        "precompile": 3857601915
+      },
+      "peak_heap_bytes": 897720,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_1024-fixed_src_dst_False-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 40429786336,
+        "memory": 10623012599,
+        "opcode": 6809372302,
+        "precompile": 3240865184
+      },
+      "peak_heap_bytes": 897720,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_1024-fixed_src_dst_False-mem_size_10240-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 40430038180,
+        "memory": 10623089754,
+        "opcode": 6809399389,
+        "precompile": 3240913494
+      },
+      "peak_heap_bytes": 900824,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_1024-fixed_src_dst_False-mem_size_1048576-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 40429948714,
+        "memory": 10623053531,
+        "opcode": 6809380511,
+        "precompile": 3240922147
+      },
+      "peak_heap_bytes": 898944,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_1024-fixed_src_dst_False-mem_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 40429805246,
+        "memory": 10623015961,
+        "opcode": 6809375407,
+        "precompile": 3240843124
+      },
+      "peak_heap_bytes": 897672,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_1024-fixed_src_dst_False-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 40429785468,
+        "memory": 10623021005,
+        "opcode": 6809366911,
+        "precompile": 3240916670
+      },
+      "peak_heap_bytes": 897760,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_1024-fixed_src_dst_True-mem_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 24722348286,
+        "memory": 9466250046,
+        "opcode": 3860294958,
+        "precompile": 3409884499
+      },
+      "peak_heap_bytes": 897640,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_1024-fixed_src_dst_True-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 24722520088,
+        "memory": 9466299027,
+        "opcode": 3860325022,
+        "precompile": 3409942341
+      },
+      "peak_heap_bytes": 898864,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_1024-fixed_src_dst_True-mem_size_10240-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 24722360996,
+        "memory": 9466254510,
+        "opcode": 3860300046,
+        "precompile": 3409897870
+      },
+      "peak_heap_bytes": 897632,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_1024-fixed_src_dst_True-mem_size_1048576-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 24722539990,
+        "memory": 9466338230,
+        "opcode": 3860319923,
+        "precompile": 3409983931
+      },
+      "peak_heap_bytes": 900376,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_1024-fixed_src_dst_True-mem_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 24722362980,
+        "memory": 9466256367,
+        "opcode": 3860304437,
+        "precompile": 3409891665
+      },
+      "peak_heap_bytes": 897616,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_1024-fixed_src_dst_True-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 24722612964,
+        "memory": 9466352400,
+        "opcode": 3860341038,
+        "precompile": 3410026901
+      },
+      "peak_heap_bytes": 900768,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_256-fixed_src_dst_False-mem_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 105044719292,
+        "memory": 15246850744,
+        "opcode": 14684476233,
+        "precompile": 5145734259
+      },
+      "peak_heap_bytes": 634912,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_256-fixed_src_dst_False-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 105044726050,
+        "memory": 15242776714,
+        "opcode": 14684540069,
+        "precompile": 4743130359
+      },
+      "peak_heap_bytes": 634912,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_256-fixed_src_dst_False-mem_size_10240-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 105044984652,
+        "memory": 15242860830,
+        "opcode": 14684572582,
+        "precompile": 4743201026
+      },
+      "peak_heap_bytes": 637984,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_256-fixed_src_dst_False-mem_size_1048576-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 105044890598,
+        "memory": 15242816653,
+        "opcode": 14684557148,
+        "precompile": 4743185799
+      },
+      "peak_heap_bytes": 636144,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_256-fixed_src_dst_False-mem_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 105044713836,
+        "memory": 15242756917,
+        "opcode": 14684537904,
+        "precompile": 4743062420
+      },
+      "peak_heap_bytes": 634848,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_256-fixed_src_dst_False-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 105044725306,
+        "memory": 15242775585,
+        "opcode": 14684540908,
+        "precompile": 4743133842
+      },
+      "peak_heap_bytes": 634896,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_256-fixed_src_dst_True-mem_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 75450709660,
+        "memory": 13023581009,
+        "opcode": 9564413467,
+        "precompile": 4148431796
+      },
+      "peak_heap_bytes": 634800,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_256-fixed_src_dst_True-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 75450880904,
+        "memory": 13023623032,
+        "opcode": 9564452480,
+        "precompile": 4148475290
+      },
+      "peak_heap_bytes": 636048,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_256-fixed_src_dst_True-mem_size_10240-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 75450713752,
+        "memory": 13023578593,
+        "opcode": 9564446818,
+        "precompile": 4148401424
+      },
+      "peak_heap_bytes": 634832,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_256-fixed_src_dst_True-mem_size_1048576-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 75450897520,
+        "memory": 13023672153,
+        "opcode": 9564452954,
+        "precompile": 4148447095
+      },
+      "peak_heap_bytes": 637544,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_256-fixed_src_dst_True-mem_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 75450762608,
+        "memory": 13023591300,
+        "opcode": 9564457329,
+        "precompile": 4148452111
+      },
+      "peak_heap_bytes": 634816,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_256-fixed_src_dst_True-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 75450960946,
+        "memory": 13023663309,
+        "opcode": 9564473177,
+        "precompile": 4148489943
+      },
+      "peak_heap_bytes": 637928,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_32-fixed_src_dst_False-mem_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 192888274152,
+        "memory": 21591263952,
+        "opcode": 25801538391,
+        "precompile": 6420928920
+      },
+      "peak_heap_bytes": 564496,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_32-fixed_src_dst_False-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 198280497480,
+        "memory": 21885890636,
+        "opcode": 26621668833,
+        "precompile": 7458126213
+      },
+      "peak_heap_bytes": 564488,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_32-fixed_src_dst_False-mem_size_10240-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 198280744054,
+        "memory": 21885995198,
+        "opcode": 26621714550,
+        "precompile": 7458117836
+      },
+      "peak_heap_bytes": 567592,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_32-fixed_src_dst_False-mem_size_1048576-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 198280681434,
+        "memory": 21885940563,
+        "opcode": 26621695897,
+        "precompile": 7458212306
+      },
+      "peak_heap_bytes": 565720,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_32-fixed_src_dst_False-mem_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 198280504300,
+        "memory": 21885889833,
+        "opcode": 26621675075,
+        "precompile": 7458091355
+      },
+      "peak_heap_bytes": 564400,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_32-fixed_src_dst_False-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 198280501262,
+        "memory": 21885893282,
+        "opcode": 26621672901,
+        "precompile": 7458137320
+      },
+      "peak_heap_bytes": 564496,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_32-fixed_src_dst_True-mem_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 188545778404,
+        "memory": 20950894837,
+        "opcode": 22142997937,
+        "precompile": 6262856728
+      },
+      "peak_heap_bytes": 564440,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_32-fixed_src_dst_True-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 188545875124,
+        "memory": 20950941520,
+        "opcode": 22143058500,
+        "precompile": 6262885444
+      },
+      "peak_heap_bytes": 565712,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_32-fixed_src_dst_True-mem_size_10240-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 188545727936,
+        "memory": 20950908725,
+        "opcode": 22143047980,
+        "precompile": 6262865149
+      },
+      "peak_heap_bytes": 564472,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_32-fixed_src_dst_True-mem_size_1048576-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 188545906186,
+        "memory": 20950974480,
+        "opcode": 22143072781,
+        "precompile": 6262874480
+      },
+      "peak_heap_bytes": 567192,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_32-fixed_src_dst_True-mem_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 188545711072,
+        "memory": 20950896904,
+        "opcode": 22143044034,
+        "precompile": 6262839039
+      },
+      "peak_heap_bytes": 564472,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatacopy_from_origin[fork_Amsterdam-blockchain_test-calldata_size_32-fixed_src_dst_True-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 188545973952,
+        "memory": 20950993293,
+        "opcode": 22143082387,
+        "precompile": 6262639794
+      },
+      "peak_heap_bytes": 567576,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldataload[fork_Amsterdam-blockchain_test-zero_data_False-calldata_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 238330521602,
+        "memory": 28905837024,
+        "opcode": 25505533514,
+        "precompile": 10791495065
+      },
+      "peak_heap_bytes": 18305784,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldataload[fork_Amsterdam-blockchain_test-zero_data_False-calldata_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 269630512942,
+        "memory": 36544515887,
+        "opcode": 45762959290,
+        "precompile": 13419861181
+      },
+      "peak_heap_bytes": 18638376,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldataload[fork_Amsterdam-blockchain_test-zero_data_False-calldata_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 269819915254,
+        "memory": 36561244517,
+        "opcode": 39335239364,
+        "precompile": 13414749155
+      },
+      "peak_heap_bytes": 18387200,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldataload[fork_Amsterdam-blockchain_test-zero_data_False-calldata_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 269875476368,
+        "memory": 36571983445,
+        "opcode": 37187053260,
+        "precompile": 13411337627
+      },
+      "peak_heap_bytes": 18321928,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldataload[fork_Amsterdam-blockchain_test-zero_data_True-calldata_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 238330521602,
+        "memory": 28905837024,
+        "opcode": 25505533514,
+        "precompile": 10791495065
+      },
+      "peak_heap_bytes": 18305784,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldataload[fork_Amsterdam-blockchain_test-zero_data_True-calldata_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 269828347936,
+        "memory": 36566461273,
+        "opcode": 37201392766,
+        "precompile": 13431525585
+      },
+      "peak_heap_bytes": 18649984,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldataload[fork_Amsterdam-blockchain_test-zero_data_True-calldata_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 269869995320,
+        "memory": 36570807724,
+        "opcode": 30745608079,
+        "precompile": 13415321675
+      },
+      "peak_heap_bytes": 18392264,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldataload[fork_Amsterdam-blockchain_test-zero_data_True-calldata_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 269881347086,
+        "memory": 36572766465,
+        "opcode": 28590578988,
+        "precompile": 13411634385
+      },
+      "peak_heap_bytes": 18321928,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatasize[fork_Amsterdam-blockchain_test-zero_data_False-calldata_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 213166890362,
+        "memory": 27752548952,
+        "opcode": 34262242437,
+        "precompile": 10833981010
+      },
+      "peak_heap_bytes": 43455952,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatasize[fork_Amsterdam-blockchain_test-zero_data_False-calldata_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 213102210350,
+        "memory": 27743418716,
+        "opcode": 29066682139,
+        "precompile": 10845290922
+      },
+      "peak_heap_bytes": 43761208,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatasize[fork_Amsterdam-blockchain_test-zero_data_False-calldata_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 213250082954,
+        "memory": 27754803340,
+        "opcode": 29050016216,
+        "precompile": 10836500107
+      },
+      "peak_heap_bytes": 43531280,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatasize[fork_Amsterdam-blockchain_test-zero_data_False-calldata_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 213292186534,
+        "memory": 27756661946,
+        "opcode": 29039166229,
+        "precompile": 10833201509
+      },
+      "peak_heap_bytes": 43466968,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatasize[fork_Amsterdam-blockchain_test-zero_data_True-calldata_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 213166890362,
+        "memory": 27752548952,
+        "opcode": 34262242437,
+        "precompile": 10833981010
+      },
+      "peak_heap_bytes": 43455952,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatasize[fork_Amsterdam-blockchain_test-zero_data_True-calldata_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 213259108604,
+        "memory": 27766686031,
+        "opcode": 29088016833,
+        "precompile": 10855464837
+      },
+      "peak_heap_bytes": 43794128,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatasize[fork_Amsterdam-blockchain_test-zero_data_True-calldata_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 213288981196,
+        "memory": 27762108904,
+        "opcode": 29055311157,
+        "precompile": 10838519690
+      },
+      "peak_heap_bytes": 43537320,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_calldatasize[fork_Amsterdam-blockchain_test-zero_data_True-calldata_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 213297837338,
+        "memory": 27757691950,
+        "opcode": 29039897014,
+        "precompile": 10834632254
+      },
+      "peak_heap_bytes": 43472080,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_callvalue_from_call[fork_Amsterdam-blockchain_test-non_zero_value_False-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 219589948754,
+        "memory": 29941798651,
+        "opcode": 27957512013,
+        "precompile": 1534835855
+      },
+      "peak_heap_bytes": 43390464,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_callvalue_from_call[fork_Amsterdam-blockchain_test-non_zero_value_True-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 44819053086,
+        "memory": 6164895830,
+        "opcode": 6254909078,
+        "precompile": 572309698
+      },
+      "peak_heap_bytes": 23518208,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_callvalue_from_origin[fork_Amsterdam-blockchain_test-non_zero_value_False-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 179706002668,
+        "memory": 20846191013,
+        "opcode": 29471568804,
+        "precompile": 39635214
+      },
+      "peak_heap_bytes": 548224,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_callvalue_from_origin[fork_Amsterdam-blockchain_test-non_zero_value_True-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 179643219298,
+        "memory": 20839026323,
+        "opcode": 29461620590,
+        "precompile": 39866038
+      },
+      "peak_heap_bytes": 561120,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_False-return_size_0-mem_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 240551856920,
+        "memory": 25885144104,
+        "opcode": 31060435127,
+        "precompile": 4646908079
+      },
+      "peak_heap_bytes": 548368,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_False-return_size_0-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 240549880546,
+        "memory": 25885040313,
+        "opcode": 31060418497,
+        "precompile": 4646893730
+      },
+      "peak_heap_bytes": 552112,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_False-return_size_0-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 240551277902,
+        "memory": 25885159423,
+        "opcode": 31060572943,
+        "precompile": 4646908681
+      },
+      "peak_heap_bytes": 551120,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_False-return_size_1024-mem_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 40247415816,
+        "memory": 10757370751,
+        "opcode": 5492610278,
+        "precompile": 9578673961
+      },
+      "peak_heap_bytes": 851832,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_False-return_size_1024-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 40247537088,
+        "memory": 10757383235,
+        "opcode": 5492669492,
+        "precompile": 9578671651
+      },
+      "peak_heap_bytes": 853120,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_False-return_size_1024-mem_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 40247538948,
+        "memory": 10757382333,
+        "opcode": 5492645923,
+        "precompile": 9578663645
+      },
+      "peak_heap_bytes": 853888,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_False-return_size_1024-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 40247879948,
+        "memory": 10757503307,
+        "opcode": 5492675662,
+        "precompile": 9578760571
+      },
+      "peak_heap_bytes": 854864,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_False-return_size_10240-mem_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 4718510806,
+        "memory": 8090027242,
+        "opcode": 746992327,
+        "precompile": 9903564204
+      },
+      "peak_heap_bytes": 852352,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_False-return_size_10240-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 4718640014,
+        "memory": 8090042823,
+        "opcode": 747019348,
+        "precompile": 9903465778
+      },
+      "peak_heap_bytes": 858400,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_False-return_size_10240-mem_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 4718642494,
+        "memory": 8090030999,
+        "opcode": 747006660,
+        "precompile": 9903511651
+      },
+      "peak_heap_bytes": 853840,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_False-return_size_10240-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 4718643300,
+        "memory": 8090025206,
+        "opcode": 747009266,
+        "precompile": 9903506638
+      },
+      "peak_heap_bytes": 852696,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_False-return_size_1048576-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 108672422,
+        "memory": 5776959493,
+        "opcode": 27319361,
+        "precompile": 7311205223
+      },
+      "peak_heap_bytes": 14728216,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_False-return_size_1048576-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 108465900,
+        "memory": 5776860617,
+        "opcode": 27269751,
+        "precompile": 7311455907
+      },
+      "peak_heap_bytes": 14720752,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_False-return_size_256-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 110774614584,
+        "memory": 16050857011,
+        "opcode": 13565650145,
+        "precompile": 8931265208
+      },
+      "peak_heap_bytes": 952216,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_False-return_size_32-mem_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 226918653360,
+        "memory": 24767961445,
+        "opcode": 27774904950,
+        "precompile": 7912339074
+      },
+      "peak_heap_bytes": 1122400,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_False-return_size_32-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 226917754980,
+        "memory": 24768317346,
+        "opcode": 27775734064,
+        "precompile": 7912330341
+      },
+      "peak_heap_bytes": 1128920,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_0-mem_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 202001621230,
+        "memory": 22554052177,
+        "opcode": 26547823230,
+        "precompile": 5913874105
+      },
+      "peak_heap_bytes": 548344,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_0-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 201999762346,
+        "memory": 22553894778,
+        "opcode": 26547948219,
+        "precompile": 5913782404
+      },
+      "peak_heap_bytes": 549352,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_0-mem_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 202000648946,
+        "memory": 22553967444,
+        "opcode": 26547956349,
+        "precompile": 5913801106
+      },
+      "peak_heap_bytes": 548624,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_1024-mem_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 22777094380,
+        "memory": 9324467731,
+        "opcode": 2987256319,
+        "precompile": 2735734561
+      },
+      "peak_heap_bytes": 797288,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_1024-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 22777488142,
+        "memory": 9324580013,
+        "opcode": 2987317971,
+        "precompile": 2735543031
+      },
+      "peak_heap_bytes": 799200,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_1024-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 22777244482,
+        "memory": 9324489122,
+        "opcode": 2987281934,
+        "precompile": 2735771401
+      },
+      "peak_heap_bytes": 797584,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_10240-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 2554058814,
+        "memory": 7914560316,
+        "opcode": 434078589,
+        "precompile": 2321824896
+      },
+      "peak_heap_bytes": 863344,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_10240-mem_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 2553937108,
+        "memory": 7914495191,
+        "opcode": 434033128,
+        "precompile": 2321495006
+      },
+      "peak_heap_bytes": 856488,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_10240-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 2553737220,
+        "memory": 7914397151,
+        "opcode": 433999651,
+        "precompile": 2321692351
+      },
+      "peak_heap_bytes": 852584,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_1048576-mem_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 91958462,
+        "memory": 5775116150,
+        "opcode": 24416407,
+        "precompile": 1700339691
+      },
+      "peak_heap_bytes": 14723208,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_1048576-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 91763534,
+        "memory": 5775039172,
+        "opcode": 24383573,
+        "precompile": 1700475997
+      },
+      "peak_heap_bytes": 14725480,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_1048576-mem_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 91772772,
+        "memory": 5775039055,
+        "opcode": 24384787,
+        "precompile": 1700576129
+      },
+      "peak_heap_bytes": 14721712,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_1048576-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 91777546,
+        "memory": 5775041046,
+        "opcode": 24393189,
+        "precompile": 1700573151
+      },
+      "peak_heap_bytes": 14720744,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_256-mem_size_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 70838603006,
+        "memory": 12673929497,
+        "opcode": 7975370375,
+        "precompile": 3719349294
+      },
+      "peak_heap_bytes": 898088,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_256-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 70838315574,
+        "memory": 12673859517,
+        "opcode": 7975630074,
+        "precompile": 3719223799
+      },
+      "peak_heap_bytes": 899128,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_256-mem_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 70838789316,
+        "memory": 12673947224,
+        "opcode": 7975425468,
+        "precompile": 3719298071
+      },
+      "peak_heap_bytes": 900328,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_256-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 70838836870,
+        "memory": 12673985831,
+        "opcode": 7975440617,
+        "precompile": 3719023752
+      },
+      "peak_heap_bytes": 900624,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_32-mem_size_1024-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 185047924900,
+        "memory": 20633678445,
+        "opcode": 20812987299,
+        "precompile": 6570495767
+      },
+      "peak_heap_bytes": 1180240,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_32-mem_size_256-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 185048752600,
+        "memory": 20633894564,
+        "opcode": 20812731401,
+        "precompile": 6570520619
+      },
+      "peak_heap_bytes": 1178768,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_32-mem_size_32-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 185048972390,
+        "memory": 20633920068,
+        "opcode": 20812742102,
+        "precompile": 6570520322
+      },
+      "peak_heap_bytes": 1178376,
+      "peak_stack_bytes": 55856
+    }
+  }
+}
