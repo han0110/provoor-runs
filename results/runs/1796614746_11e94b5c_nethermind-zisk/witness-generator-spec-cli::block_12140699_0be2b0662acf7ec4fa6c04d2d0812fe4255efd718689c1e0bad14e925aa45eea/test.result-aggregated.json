@@ -1,0 +1,22 @@
+{
+  "time_total": 2366758205,
+  "gas_used_total": 71254661,
+  "gas_used_time_total": 2366758205,
+  "success": 1,
+  "fail": 0,
+  "msg_count": 1,
+  "method_stats": {
+    "times": {
+      "engine_proveStatelessValidator": {
+        "count": 1,
+        "last": 2366758205
+      }
+    },
+    "mgas_s": {
+      "engine_proveStatelessValidator": {
+        "count": 1,
+        "last": 30.106438777509172
+      }
+    }
+  }
+}

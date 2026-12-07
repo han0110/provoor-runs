@@ -1,6 +1,138 @@
 {
-  "generated": 1796621384,
+  "generated": 1796624350,
   "entries": [
+    {
+      "run_id": "1796614746_11e94b5c_nethermind-zisk",
+      "timestamp": 1796614746,
+      "timestamp_end": 1796617041,
+      "suite_hash": "7f3dd30bae42c5c4",
+      "instance": {
+        "id": "nethermind-zisk",
+        "client": "provoor",
+        "image": "ghcr.io/han0110/provoor/provoor:latest",
+        "rollback_strategy": "rpc-debug-setHead"
+      },
+      "tests": {
+        "tests_total": 1000,
+        "tests_passed": 1000,
+        "tests_failed": 0,
+        "steps": {
+          "test": {
+            "success": 1000,
+            "fail": 0,
+            "duration": 2126134121077,
+            "gas_used": 64705495634,
+            "gas_used_duration": 2126134121077
+          }
+        }
+      },
+      "status": "completed",
+      "metadata": {
+        "stateless_validator": "nethermind",
+        "stateless_validator_version": "v2.3.0-preview+6",
+        "zkvm": "zisk",
+        "zkvm_version": "v1.4.0-alpha"
+      }
+    },
+    {
+      "run_id": "1796611521_9ede5c1a_zesu-zisk",
+      "timestamp": 1796611521,
+      "timestamp_end": 1796614731,
+      "suite_hash": "7f3dd30bae42c5c4",
+      "instance": {
+        "id": "zesu-zisk",
+        "client": "provoor",
+        "image": "ghcr.io/han0110/provoor/provoor:latest",
+        "rollback_strategy": "rpc-debug-setHead"
+      },
+      "tests": {
+        "tests_total": 1000,
+        "tests_passed": 1000,
+        "tests_failed": 0,
+        "steps": {
+          "test": {
+            "success": 1000,
+            "fail": 0,
+            "duration": 3039171851579,
+            "gas_used": 64705495634,
+            "gas_used_duration": 3039171851579
+          }
+        }
+      },
+      "status": "completed",
+      "metadata": {
+        "stateless_validator": "zesu",
+        "stateless_validator_version": "tests@v21.0.7",
+        "zkvm": "zisk",
+        "zkvm_version": "v1.4.0-alpha"
+      }
+    },
+    {
+      "run_id": "1796606721_eaec5ad9_ethrex-zisk",
+      "timestamp": 1796606721,
+      "timestamp_end": 1796611498,
+      "suite_hash": "7f3dd30bae42c5c4",
+      "instance": {
+        "id": "ethrex-zisk",
+        "client": "provoor",
+        "image": "ghcr.io/han0110/provoor/provoor:latest",
+        "rollback_strategy": "rpc-debug-setHead"
+      },
+      "tests": {
+        "tests_total": 1000,
+        "tests_passed": 1000,
+        "tests_failed": 0,
+        "steps": {
+          "test": {
+            "success": 1000,
+            "fail": 0,
+            "duration": 4602903010162,
+            "gas_used": 64705495634,
+            "gas_used_duration": 4602903010162
+          }
+        }
+      },
+      "status": "completed",
+      "metadata": {
+        "stateless_validator": "ethrex",
+        "stateless_validator_version": "v33.0.0-rc.1",
+        "zkvm": "zisk",
+        "zkvm_version": "v1.4.0-alpha"
+      }
+    },
+    {
+      "run_id": "1796602079_aaa54a93_reth-zisk",
+      "timestamp": 1796602079,
+      "timestamp_end": 1796606694,
+      "suite_hash": "7f3dd30bae42c5c4",
+      "instance": {
+        "id": "reth-zisk",
+        "client": "provoor",
+        "image": "ghcr.io/han0110/provoor/provoor:latest",
+        "rollback_strategy": "rpc-debug-setHead"
+      },
+      "tests": {
+        "tests_total": 1000,
+        "tests_passed": 989,
+        "tests_failed": 11,
+        "steps": {
+          "test": {
+            "success": 989,
+            "fail": 11,
+            "duration": 4438177021372,
+            "gas_used": 63934526886,
+            "gas_used_duration": 4405417667883
+          }
+        }
+      },
+      "status": "completed",
+      "metadata": {
+        "stateless_validator": "reth",
+        "stateless_validator_version": "v0.1.0-rc.9",
+        "zkvm": "zisk",
+        "zkvm_version": "v1.4.0-alpha"
+      }
+    },
     {
       "run_id": "1796466491_de0abbe3_nethermind-zisk",
       "timestamp": 1796466491,
