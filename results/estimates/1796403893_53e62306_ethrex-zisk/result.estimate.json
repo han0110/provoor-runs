@@ -11676,6 +11676,1502 @@
       },
       "peak_heap_bytes": 29755672,
       "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/precompile/test_sha256.py::test_sha256_uncachable[fork_Amsterdam-blockchain_test-size_64-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 108104781744,
+        "memory": 20815100739,
+        "opcode": 20528183848,
+        "precompile": 23177491299
+      },
+      "peak_heap_bytes": 28230720,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_mix_operations.py::test_jumpdest_analysis[fork_Amsterdam-blockchain_test-00-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 488890159424,
+        "memory": 52779259439,
+        "opcode": 246430318685,
+        "precompile": 2500837097
+      },
+      "peak_heap_bytes": 18697704,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_mix_operations.py::test_jumpdest_analysis[fork_Amsterdam-blockchain_test-5b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 997465456612,
+        "memory": 62531979412,
+        "opcode": 445496504082,
+        "precompile": 2497949334
+      },
+      "peak_heap_bytes": 18683352,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_mix_operations.py::test_jumpdest_analysis[fork_Amsterdam-blockchain_test-605b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 368501796134,
+        "memory": 29521902406,
+        "opcode": 140089514311,
+        "precompile": 2497956095
+      },
+      "peak_heap_bytes": 18683352,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_mix_operations.py::test_jumpdest_analysis[fork_Amsterdam-blockchain_test-605b5b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 598509196184,
+        "memory": 47088480831,
+        "opcode": 243375227019,
+        "precompile": 2497961201
+      },
+      "peak_heap_bytes": 18683352,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_mix_operations.py::test_jumpdest_analysis[fork_Amsterdam-blockchain_test-615b5b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 249626406320,
+        "memory": 21898826106,
+        "opcode": 94787567937,
+        "precompile": 2497952258
+      },
+      "peak_heap_bytes": 18683424,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_mix_operations.py::test_jumpdest_analysis[fork_Amsterdam-blockchain_test-615b5b5b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 458359012104,
+        "memory": 39344610860,
+        "opcode": 183651478202,
+        "precompile": 2497959317
+      },
+      "peak_heap_bytes": 18683352,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_mix_operations.py::test_jumpdest_analysis[fork_Amsterdam-blockchain_test-e65b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 757860207384,
+        "memory": 62531994602,
+        "opcode": 382205667398,
+        "precompile": 2497980863
+      },
+      "peak_heap_bytes": 18683352,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_mix_operations.py::test_jumpdest_analysis[fork_Amsterdam-blockchain_test-e75b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 757860201556,
+        "memory": 62531977891,
+        "opcode": 382205664544,
+        "precompile": 2497955705
+      },
+      "peak_heap_bytes": 18683432,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_mix_operations.py::test_jumpdest_analysis[fork_Amsterdam-blockchain_test-e85b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 757860197836,
+        "memory": 62531985976,
+        "opcode": 382205668580,
+        "precompile": 2497973140
+      },
+      "peak_heap_bytes": 18683352,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_mix_operations.py::test_jumpdest_analysis[fork_Amsterdam-blockchain_test-random_jumpdest_push1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 596544982368,
+        "memory": 46490507086,
+        "opcode": 243262658091,
+        "precompile": 2470260635
+      },
+      "peak_heap_bytes": 18677544,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_mix_operations.py::test_jumpdest_analysis[fork_Amsterdam-blockchain_test-random_stop_jumpdest-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 758446163246,
+        "memory": 62569315109,
+        "opcode": 347100364597,
+        "precompile": 2511248232
+      },
+      "peak_heap_bytes": 18656680,
+      "peak_stack_bytes": 57520
+    },
+    "benchmark/compute/scenario/test_mix_operations.py::test_jumpdest_analysis[fork_Amsterdam-blockchain_test-random_stop_jumpdest_2push1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 510856110532,
+        "memory": 44629058434,
+        "opcode": 209888881223,
+        "precompile": 2514116739
+      },
+      "peak_heap_bytes": 18642352,
+      "peak_stack_bytes": 57520
+    },
+    "benchmark/compute/scenario/test_mix_operations.py::test_jumpdest_analysis[fork_Amsterdam-blockchain_test-random_stop_jumpdest_push1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 574446691516,
+        "memory": 49819562589,
+        "opcode": 244091279245,
+        "precompile": 2492691204
+      },
+      "peak_heap_bytes": 18658536,
+      "peak_stack_bytes": 57520
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_auth_transaction[fork_Amsterdam-blockchain_test-transfer_amount_False-empty_account_False-zero_delegation_False-empty_authority_False-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 20790292848,
+        "memory": 5329399721,
+        "opcode": 4588807642,
+        "precompile": 11683855242
+      },
+      "peak_heap_bytes": 127745544,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_auth_transaction[fork_Amsterdam-blockchain_test-transfer_amount_False-empty_account_False-zero_delegation_False-empty_authority_True-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 1424666814,
+        "memory": 347716848,
+        "opcode": 312857711,
+        "precompile": 804390244
+      },
+      "peak_heap_bytes": 8180888,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_auth_transaction[fork_Amsterdam-blockchain_test-transfer_amount_False-empty_account_False-zero_delegation_True-empty_authority_False-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 22450760170,
+        "memory": 5531398039,
+        "opcode": 4849198621,
+        "precompile": 11756531206
+      },
+      "peak_heap_bytes": 128656536,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_auth_transaction[fork_Amsterdam-blockchain_test-transfer_amount_False-empty_account_False-zero_delegation_True-empty_authority_True-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 1404903570,
+        "memory": 361195662,
+        "opcode": 311569685,
+        "precompile": 886866322
+      },
+      "peak_heap_bytes": 8669968,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_auth_transaction[fork_Amsterdam-blockchain_test-transfer_amount_False-empty_account_True-zero_delegation_False-empty_authority_False-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 20784807460,
+        "memory": 5324872455,
+        "opcode": 4587966722,
+        "precompile": 11674180507
+      },
+      "peak_heap_bytes": 127328408,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_auth_transaction[fork_Amsterdam-blockchain_test-transfer_amount_False-empty_account_True-zero_delegation_False-empty_authority_True-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 1421736012,
+        "memory": 346208942,
+        "opcode": 312440839,
+        "precompile": 802242035
+      },
+      "peak_heap_bytes": 8151280,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_auth_transaction[fork_Amsterdam-blockchain_test-transfer_amount_False-empty_account_True-zero_delegation_True-empty_authority_False-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 22452858126,
+        "memory": 5525984247,
+        "opcode": 4850364632,
+        "precompile": 11756501133
+      },
+      "peak_heap_bytes": 128631056,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_auth_transaction[fork_Amsterdam-blockchain_test-transfer_amount_False-empty_account_True-zero_delegation_True-empty_authority_True-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 1400675976,
+        "memory": 360333091,
+        "opcode": 311222271,
+        "precompile": 884466350
+      },
+      "peak_heap_bytes": 8637632,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_auth_transaction[fork_Amsterdam-blockchain_test-transfer_amount_True-empty_account_False-zero_delegation_False-empty_authority_False-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 20801052452,
+        "memory": 5327563198,
+        "opcode": 4590449804,
+        "precompile": 11686701947
+      },
+      "peak_heap_bytes": 127359176,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_auth_transaction[fork_Amsterdam-blockchain_test-transfer_amount_True-empty_account_False-zero_delegation_False-empty_authority_True-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 1430357422,
+        "memory": 348801470,
+        "opcode": 313993951,
+        "precompile": 806780015
+      },
+      "peak_heap_bytes": 8210456,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_auth_transaction[fork_Amsterdam-blockchain_test-transfer_amount_True-empty_account_False-zero_delegation_True-empty_authority_False-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 22459644398,
+        "memory": 5525328014,
+        "opcode": 4853002175,
+        "precompile": 11755387358
+      },
+      "peak_heap_bytes": 128659600,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_auth_transaction[fork_Amsterdam-blockchain_test-transfer_amount_True-empty_account_False-zero_delegation_True-empty_authority_True-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 1412274750,
+        "memory": 363164698,
+        "opcode": 312874196,
+        "precompile": 890171005
+      },
+      "peak_heap_bytes": 8706920,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_auth_transaction[fork_Amsterdam-blockchain_test-transfer_amount_True-empty_account_True-zero_delegation_False-empty_authority_False-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 20579785612,
+        "memory": 5312199530,
+        "opcode": 4544444139,
+        "precompile": 11561114406
+      },
+      "peak_heap_bytes": 126298176,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_auth_transaction[fork_Amsterdam-blockchain_test-transfer_amount_True-empty_account_True-zero_delegation_False-empty_authority_True-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 1413309964,
+        "memory": 344253827,
+        "opcode": 310359574,
+        "precompile": 798237217
+      },
+      "peak_heap_bytes": 8120728,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_auth_transaction[fork_Amsterdam-blockchain_test-transfer_amount_True-empty_account_True-zero_delegation_True-empty_authority_False-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 22218076898,
+        "memory": 5470693105,
+        "opcode": 4800099560,
+        "precompile": 11640837146
+      },
+      "peak_heap_bytes": 127550424,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_auth_transaction[fork_Amsterdam-blockchain_test-transfer_amount_True-empty_account_True-zero_delegation_True-empty_authority_True-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 1393045698,
+        "memory": 357578444,
+        "opcode": 309059871,
+        "precompile": 879029614
+      },
+      "peak_heap_bytes": 8462176,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_block_full_access_list_and_data[fork_Amsterdam-blockchain_test-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 3788105388,
+        "memory": 1511504040,
+        "opcode": 1147746359,
+        "precompile": 6008270049
+      },
+      "peak_heap_bytes": 80716960,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_block_full_data[fork_Amsterdam-blockchain_test-zero_byte_False-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 3653499792,
+        "memory": 1484438207,
+        "opcode": 1001667599,
+        "precompile": 5973969330
+      },
+      "peak_heap_bytes": 84556424,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_block_full_data[fork_Amsterdam-blockchain_test-zero_byte_True-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 3653480200,
+        "memory": 1484424237,
+        "opcode": 964743763,
+        "precompile": 5973921187
+      },
+      "peak_heap_bytes": 84556424,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_contract_creation[fork_Amsterdam-blockchain_test-contract_size_0-transfer_amount_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 3249859642,
+        "memory": 720010395,
+        "opcode": 749992994,
+        "precompile": 1209281039
+      },
+      "peak_heap_bytes": 12540600,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_contract_creation[fork_Amsterdam-blockchain_test-contract_size_0-transfer_amount_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 3543420714,
+        "memory": 779500758,
+        "opcode": 806754325,
+        "precompile": 1444604114
+      },
+      "peak_heap_bytes": 14602440,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_contract_creation[fork_Amsterdam-blockchain_test-contract_size_1-transfer_amount_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 3413693030,
+        "memory": 744326978,
+        "opcode": 780436993,
+        "precompile": 1218214926
+      },
+      "peak_heap_bytes": 12938872,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_contract_creation[fork_Amsterdam-blockchain_test-contract_size_1-transfer_amount_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 3703604968,
+        "memory": 803545783,
+        "opcode": 835726818,
+        "precompile": 1452213417
+      },
+      "peak_heap_bytes": 15058096,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_contract_creation[fork_Amsterdam-blockchain_test-contract_size_max-transfer_amount_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 104206686,
+        "memory": 33968775,
+        "opcode": 32967834,
+        "precompile": 112688022
+      },
+      "peak_heap_bytes": 1995720,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_contract_creation[fork_Amsterdam-blockchain_test-contract_size_max-transfer_amount_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 104484012,
+        "memory": 31371013,
+        "opcode": 33018922,
+        "precompile": 112678370
+      },
+      "peak_heap_bytes": 1997736,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_empty_block[fork_Amsterdam-blockchain_test-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 18246166,
+        "memory": 4301096,
+        "opcode": 4571147,
+        "precompile": 5947990
+      },
+      "peak_heap_bytes": 96184,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-delegated_account-transfer_amount_0-case_id_a_to_a-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 37210031910,
+        "memory": 9289405902,
+        "opcode": 7535919190,
+        "precompile": 17025160229
+      },
+      "peak_heap_bytes": 149093144,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-delegated_account-transfer_amount_0-case_id_a_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 25892472426,
+        "memory": 6467487273,
+        "opcode": 5320234756,
+        "precompile": 11428722876
+      },
+      "peak_heap_bytes": 99585904,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-delegated_account-transfer_amount_0-case_id_a_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 30936619074,
+        "memory": 7874112619,
+        "opcode": 6333075340,
+        "precompile": 13553859053
+      },
+      "peak_heap_bytes": 148488096,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-delegated_account-transfer_amount_0-case_id_diff_acc_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 35158598912,
+        "memory": 8767080530,
+        "opcode": 6824641685,
+        "precompile": 14691186164
+      },
+      "peak_heap_bytes": 162897744,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-delegated_account-transfer_amount_0-case_id_diff_acc_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 40520749202,
+        "memory": 10161434606,
+        "opcode": 7760532564,
+        "precompile": 17048788667
+      },
+      "peak_heap_bytes": 209563312,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-delegated_account-transfer_amount_1-case_id_a_to_a-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 38314380560,
+        "memory": 9452624309,
+        "opcode": 7919302852,
+        "precompile": 17096851442
+      },
+      "peak_heap_bytes": 151595536,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-delegated_account-transfer_amount_1-case_id_a_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 21687414310,
+        "memory": 5332431491,
+        "opcode": 4495984296,
+        "precompile": 10598727948
+      },
+      "peak_heap_bytes": 97706696,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-delegated_account-transfer_amount_1-case_id_a_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 28615995778,
+        "memory": 7056780442,
+        "opcode": 5681354673,
+        "precompile": 13008756302
+      },
+      "peak_heap_bytes": 146227712,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-delegated_account-transfer_amount_1-case_id_diff_acc_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 28766600288,
+        "memory": 7078398416,
+        "opcode": 5662879928,
+        "precompile": 13052746838
+      },
+      "peak_heap_bytes": 146639736,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-delegated_account-transfer_amount_1-case_id_diff_acc_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 35489207092,
+        "memory": 8763778211,
+        "opcode": 6745494021,
+        "precompile": 15450866945
+      },
+      "peak_heap_bytes": 192448272,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-empty_account-transfer_amount_0-case_id_a_to_a-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 37210037676,
+        "memory": 9265139179,
+        "opcode": 7543152768,
+        "precompile": 17025211002
+      },
+      "peak_heap_bytes": 149092720,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-empty_account-transfer_amount_0-case_id_a_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29747815512,
+        "memory": 7390217966,
+        "opcode": 5998031552,
+        "precompile": 13612315049
+      },
+      "peak_heap_bytes": 111775224,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-empty_account-transfer_amount_0-case_id_a_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 32683240046,
+        "memory": 8056804577,
+        "opcode": 6703552350,
+        "precompile": 14924546878
+      },
+      "peak_heap_bytes": 133397688,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-empty_account-transfer_amount_0-case_id_diff_acc_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 40823921576,
+        "memory": 10098467098,
+        "opcode": 7754346357,
+        "precompile": 17507443011
+      },
+      "peak_heap_bytes": 183038144,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-empty_account-transfer_amount_0-case_id_diff_acc_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 44220081316,
+        "memory": 10857898783,
+        "opcode": 8387413433,
+        "precompile": 18965066919
+      },
+      "peak_heap_bytes": 207063296,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-empty_account-transfer_amount_1-case_id_a_to_a-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 38314331332,
+        "memory": 9460704767,
+        "opcode": 7926589456,
+        "precompile": 17096838805
+      },
+      "peak_heap_bytes": 151594368,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-empty_account-transfer_amount_1-case_id_a_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 23789537144,
+        "memory": 5896282109,
+        "opcode": 4852507638,
+        "precompile": 12038380320
+      },
+      "peak_heap_bytes": 104222720,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-empty_account-transfer_amount_1-case_id_a_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 2966376484,
+        "memory": 717521170,
+        "opcode": 584745956,
+        "precompile": 1418807984
+      },
+      "peak_heap_bytes": 14130368,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-empty_account-transfer_amount_1-case_id_diff_acc_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 31937441488,
+        "memory": 7878761783,
+        "opcode": 6172680440,
+        "precompile": 14868238293
+      },
+      "peak_heap_bytes": 158540536,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-empty_account-transfer_amount_1-case_id_diff_acc_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 3737992958,
+        "memory": 914108380,
+        "opcode": 708156743,
+        "precompile": 1695399974
+      },
+      "peak_heap_bytes": 19568928,
+      "peak_stack_bytes": 57520
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-non_empty_account-transfer_amount_0-case_id_a_to_a-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 37210037676,
+        "memory": 9265139179,
+        "opcode": 7543152768,
+        "precompile": 17025211002
+      },
+      "peak_heap_bytes": 149092720,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-non_empty_account-transfer_amount_0-case_id_a_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29700533196,
+        "memory": 7387414575,
+        "opcode": 5991178110,
+        "precompile": 13610393553
+      },
+      "peak_heap_bytes": 111751440,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-non_empty_account-transfer_amount_0-case_id_a_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 35718252638,
+        "memory": 9043324651,
+        "opcode": 7181561721,
+        "precompile": 16147900447
+      },
+      "peak_heap_bytes": 166974680,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-non_empty_account-transfer_amount_0-case_id_diff_acc_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 40765719324,
+        "memory": 10096162078,
+        "opcode": 7747679098,
+        "precompile": 17505354382
+      },
+      "peak_heap_bytes": 183016560,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-non_empty_account-transfer_amount_0-case_id_diff_acc_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 47186399892,
+        "memory": 11777451214,
+        "opcode": 8847322235,
+        "precompile": 20344367688
+      },
+      "peak_heap_bytes": 237592592,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-non_empty_account-transfer_amount_1-case_id_a_to_a-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 38314331332,
+        "memory": 9460704767,
+        "opcode": 7926589456,
+        "precompile": 17096838805
+      },
+      "peak_heap_bytes": 151594368,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-non_empty_account-transfer_amount_1-case_id_a_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 23809328598,
+        "memory": 5901238905,
+        "opcode": 4860213522,
+        "precompile": 12043876036
+      },
+      "peak_heap_bytes": 104301312,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-non_empty_account-transfer_amount_1-case_id_a_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 31717409440,
+        "memory": 7867993700,
+        "opcode": 6190813956,
+        "precompile": 14799575249
+      },
+      "peak_heap_bytes": 158173184,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-non_empty_account-transfer_amount_1-case_id_diff_acc_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 31912427030,
+        "memory": 7878485358,
+        "opcode": 6171368793,
+        "precompile": 14869149793
+      },
+      "peak_heap_bytes": 158650728,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_False-non_empty_account-transfer_amount_1-case_id_diff_acc_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 39469882496,
+        "memory": 9787527327,
+        "opcode": 7366748519,
+        "precompile": 17580669668
+      },
+      "peak_heap_bytes": 210810424,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-delegated_account-transfer_amount_0-case_id_a_to_a-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 26786882008,
+        "memory": 6741092641,
+        "opcode": 5460272223,
+        "precompile": 12552307470
+      },
+      "peak_heap_bytes": 105816512,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-delegated_account-transfer_amount_0-case_id_a_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 20502847890,
+        "memory": 5201378420,
+        "opcode": 4279756538,
+        "precompile": 9242160103
+      },
+      "peak_heap_bytes": 85507272,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-delegated_account-transfer_amount_0-case_id_a_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 24593475520,
+        "memory": 6337432363,
+        "opcode": 5088564987,
+        "precompile": 10966019249
+      },
+      "peak_heap_bytes": 126036784,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-delegated_account-transfer_amount_0-case_id_diff_acc_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 28019573882,
+        "memory": 7057014419,
+        "opcode": 5501369995,
+        "precompile": 11881267754
+      },
+      "peak_heap_bytes": 137584456,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-delegated_account-transfer_amount_0-case_id_diff_acc_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 32402109664,
+        "memory": 8232243613,
+        "opcode": 6263267950,
+        "precompile": 13821987443
+      },
+      "peak_heap_bytes": 175589648,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-delegated_account-transfer_amount_1-case_id_a_to_a-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 27567727926,
+        "memory": 6882369631,
+        "opcode": 5747415973,
+        "precompile": 12620818069
+      },
+      "peak_heap_bytes": 107358968,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-delegated_account-transfer_amount_1-case_id_a_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 17970482628,
+        "memory": 4518109495,
+        "opcode": 3750609496,
+        "precompile": 8979360060
+      },
+      "peak_heap_bytes": 79153176,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-delegated_account-transfer_amount_1-case_id_a_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 23768016386,
+        "memory": 5961506268,
+        "opcode": 4704060215,
+        "precompile": 11030222575
+      },
+      "peak_heap_bytes": 117668640,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-delegated_account-transfer_amount_1-case_id_diff_acc_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 23885998356,
+        "memory": 5971597986,
+        "opcode": 4691506929,
+        "precompile": 11066653551
+      },
+      "peak_heap_bytes": 118740816,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-delegated_account-transfer_amount_1-case_id_diff_acc_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29566632850,
+        "memory": 7408037103,
+        "opcode": 5570189794,
+        "precompile": 13119436843
+      },
+      "peak_heap_bytes": 156212448,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-empty_account-transfer_amount_0-case_id_a_to_a-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 26786884364,
+        "memory": 6741120869,
+        "opcode": 5461672558,
+        "precompile": 12552307045
+      },
+      "peak_heap_bytes": 105812320,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-empty_account-transfer_amount_0-case_id_a_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 22665977298,
+        "memory": 5713404243,
+        "opcode": 4634622794,
+        "precompile": 10599297563
+      },
+      "peak_heap_bytes": 92406176,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-empty_account-transfer_amount_0-case_id_a_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 24981847736,
+        "memory": 6233886959,
+        "opcode": 5199296047,
+        "precompile": 11631302993
+      },
+      "peak_heap_bytes": 111866656,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-empty_account-transfer_amount_0-case_id_diff_acc_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 31378195412,
+        "memory": 7869827523,
+        "opcode": 6053470748,
+        "precompile": 13661189611
+      },
+      "peak_heap_bytes": 152056384,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-empty_account-transfer_amount_0-case_id_diff_acc_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 34043647456,
+        "memory": 8466645858,
+        "opcode": 6564552362,
+        "precompile": 14787739714
+      },
+      "peak_heap_bytes": 171965368,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-empty_account-transfer_amount_1-case_id_a_to_a-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 27567732824,
+        "memory": 6882385668,
+        "opcode": 5745356161,
+        "precompile": 12620794636
+      },
+      "peak_heap_bytes": 107371400,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-empty_account-transfer_amount_1-case_id_a_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 19363233268,
+        "memory": 4775925571,
+        "opcode": 3998395040,
+        "precompile": 9980434640
+      },
+      "peak_heap_bytes": 84387576,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-empty_account-transfer_amount_1-case_id_a_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 2837907958,
+        "memory": 688108742,
+        "opcode": 565890423,
+        "precompile": 1385454350
+      },
+      "peak_heap_bytes": 13945712,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-empty_account-transfer_amount_1-case_id_diff_acc_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 26184498874,
+        "memory": 6433008457,
+        "opcode": 5132811649,
+        "precompile": 12328766915
+      },
+      "peak_heap_bytes": 131155976,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-empty_account-transfer_amount_1-case_id_diff_acc_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 3606105380,
+        "memory": 881891139,
+        "opcode": 690058031,
+        "precompile": 1655006096
+      },
+      "peak_heap_bytes": 19450376,
+      "peak_stack_bytes": 57520
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-non_empty_account-transfer_amount_0-case_id_a_to_a-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 26786884364,
+        "memory": 6741120869,
+        "opcode": 5461672558,
+        "precompile": 12552307045
+      },
+      "peak_heap_bytes": 105812320,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-non_empty_account-transfer_amount_0-case_id_a_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 22626174228,
+        "memory": 5709607502,
+        "opcode": 4632700866,
+        "precompile": 10601007009
+      },
+      "peak_heap_bytes": 92413976,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-non_empty_account-transfer_amount_0-case_id_a_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 27395340336,
+        "memory": 7038402447,
+        "opcode": 5587132754,
+        "precompile": 12596837889
+      },
+      "peak_heap_bytes": 139354248,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-non_empty_account-transfer_amount_0-case_id_diff_acc_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 31344079168,
+        "memory": 7863211451,
+        "opcode": 6051385083,
+        "precompile": 13651346506
+      },
+      "peak_heap_bytes": 152058584,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-non_empty_account-transfer_amount_0-case_id_diff_acc_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 36328505804,
+        "memory": 9180898100,
+        "opcode": 6874169062,
+        "precompile": 15882818517
+      },
+      "peak_heap_bytes": 193243464,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-non_empty_account-transfer_amount_1-case_id_a_to_a-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 27567732824,
+        "memory": 6882385668,
+        "opcode": 5745356161,
+        "precompile": 12620794636
+      },
+      "peak_heap_bytes": 107371400,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-non_empty_account-transfer_amount_1-case_id_a_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 19380809462,
+        "memory": 4849910215,
+        "opcode": 3999466892,
+        "precompile": 9993366495
+      },
+      "peak_heap_bytes": 84461000,
+      "peak_stack_bytes": 55856
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-non_empty_account-transfer_amount_1-case_id_a_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 26012692162,
+        "memory": 6504373739,
+        "opcode": 5142254567,
+        "precompile": 12289203272
+      },
+      "peak_heap_bytes": 130114248,
+      "peak_stack_bytes": 59184
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-non_empty_account-transfer_amount_1-case_id_diff_acc_to_b-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 26157973476,
+        "memory": 6500105332,
+        "opcode": 5129543923,
+        "precompile": 12332308489
+      },
+      "peak_heap_bytes": 131256544,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers[fork_Amsterdam-blockchain_test-warm_access_True-non_empty_account-transfer_amount_1-case_id_diff_acc_to_diff_acc-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 32578181418,
+        "memory": 8122043156,
+        "opcode": 6168935232,
+        "precompile": 14609517858
+      },
+      "peak_heap_bytes": 175470704,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000001-blockchain_test-transfer_amount_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 40943642088,
+        "memory": 10172528616,
+        "opcode": 7736436975,
+        "precompile": 17494095510
+      },
+      "peak_heap_bytes": 185817032,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000001-blockchain_test-transfer_amount_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29691702722,
+        "memory": 7360429016,
+        "opcode": 5705005871,
+        "precompile": 12538341675
+      },
+      "peak_heap_bytes": 140555688,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000002-blockchain_test-transfer_amount_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 40962686690,
+        "memory": 10180684478,
+        "opcode": 7738640819,
+        "precompile": 17504312965
+      },
+      "peak_heap_bytes": 185799120,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000002-blockchain_test-transfer_amount_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29694209196,
+        "memory": 7352467204,
+        "opcode": 5706212468,
+        "precompile": 12534539267
+      },
+      "peak_heap_bytes": 140558000,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000003-blockchain_test-transfer_amount_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 40975634212,
+        "memory": 10187924073,
+        "opcode": 7741036287,
+        "precompile": 17516390552
+      },
+      "peak_heap_bytes": 185803016,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000003-blockchain_test-transfer_amount_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29691722562,
+        "memory": 7362860169,
+        "opcode": 5704789171,
+        "precompile": 12540749596
+      },
+      "peak_heap_bytes": 140557576,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000004-blockchain_test-transfer_amount_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 40979529238,
+        "memory": 10194257340,
+        "opcode": 7743409524,
+        "precompile": 17530452285
+      },
+      "peak_heap_bytes": 185818712,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000004-blockchain_test-transfer_amount_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29697579888,
+        "memory": 7364274716,
+        "opcode": 5707756886,
+        "precompile": 12536070770
+      },
+      "peak_heap_bytes": 140557768,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000005-blockchain_test-transfer_amount_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 41122806836,
+        "memory": 10211415642,
+        "opcode": 7754020059,
+        "precompile": 17539168278
+      },
+      "peak_heap_bytes": 187092544,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000005-blockchain_test-transfer_amount_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29701558180,
+        "memory": 7364404902,
+        "opcode": 5709307032,
+        "precompile": 12541382276
+      },
+      "peak_heap_bytes": 140557456,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000006-blockchain_test-transfer_amount_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 41023969226,
+        "memory": 10208572483,
+        "opcode": 7750092340,
+        "precompile": 17548555980
+      },
+      "peak_heap_bytes": 187525536,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000006-blockchain_test-transfer_amount_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29692536560,
+        "memory": 7360781323,
+        "opcode": 5705384786,
+        "precompile": 12537201686
+      },
+      "peak_heap_bytes": 140556936,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000007-blockchain_test-transfer_amount_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 41022377934,
+        "memory": 10212454914,
+        "opcode": 7751509332,
+        "precompile": 17564508973
+      },
+      "peak_heap_bytes": 187085280,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000007-blockchain_test-transfer_amount_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29691673334,
+        "memory": 7363612664,
+        "opcode": 5704773677,
+        "precompile": 12535091218
+      },
+      "peak_heap_bytes": 140557320,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000008-blockchain_test-transfer_amount_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 41048704002,
+        "memory": 10216112620,
+        "opcode": 7756683341,
+        "precompile": 17565260573
+      },
+      "peak_heap_bytes": 185811376,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000008-blockchain_test-transfer_amount_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29694122458,
+        "memory": 7361018920,
+        "opcode": 5704773867,
+        "precompile": 12539734467
+      },
+      "peak_heap_bytes": 140557904,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000009-blockchain_test-transfer_amount_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 41037994308,
+        "memory": 10228719834,
+        "opcode": 7753213830,
+        "precompile": 17581907202
+      },
+      "peak_heap_bytes": 185803592,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000009-blockchain_test-transfer_amount_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29692137280,
+        "memory": 7362093530,
+        "opcode": 5704469030,
+        "precompile": 12535074926
+      },
+      "peak_heap_bytes": 140555536,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x000000000000000000000000000000000000000a-blockchain_test-transfer_amount_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 41046994662,
+        "memory": 10235805295,
+        "opcode": 7753942493,
+        "precompile": 17592199538
+      },
+      "peak_heap_bytes": 185806136,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x000000000000000000000000000000000000000a-blockchain_test-transfer_amount_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29692416404,
+        "memory": 7361884969,
+        "opcode": 5705795128,
+        "precompile": 12534934042
+      },
+      "peak_heap_bytes": 140556280,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x000000000000000000000000000000000000000b-blockchain_test-transfer_amount_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 41045554960,
+        "memory": 10233140400,
+        "opcode": 7755945084,
+        "precompile": 17604893640
+      },
+      "peak_heap_bytes": 185804160,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x000000000000000000000000000000000000000b-blockchain_test-transfer_amount_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29693352666,
+        "memory": 7357122164,
+        "opcode": 5705277236,
+        "precompile": 12537761653
+      },
+      "peak_heap_bytes": 140558000,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x000000000000000000000000000000000000000c-blockchain_test-transfer_amount_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 41077899740,
+        "memory": 10248746306,
+        "opcode": 7755505945,
+        "precompile": 17618336713
+      },
+      "peak_heap_bytes": 185814664,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x000000000000000000000000000000000000000c-blockchain_test-transfer_amount_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29695247882,
+        "memory": 7362983854,
+        "opcode": 5706382079,
+        "precompile": 12541248913
+      },
+      "peak_heap_bytes": 140556864,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x000000000000000000000000000000000000000d-blockchain_test-transfer_amount_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 41062785566,
+        "memory": 10251141693,
+        "opcode": 7757421691,
+        "precompile": 17625780970
+      },
+      "peak_heap_bytes": 185800728,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x000000000000000000000000000000000000000d-blockchain_test-transfer_amount_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29697756836,
+        "memory": 7364487707,
+        "opcode": 5707484445,
+        "precompile": 12534607324
+      },
+      "peak_heap_bytes": 140559472,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x000000000000000000000000000000000000000e-blockchain_test-transfer_amount_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 41098784998,
+        "memory": 10264375693,
+        "opcode": 7761590797,
+        "precompile": 17641932215
+      },
+      "peak_heap_bytes": 185799728,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x000000000000000000000000000000000000000e-blockchain_test-transfer_amount_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29694166168,
+        "memory": 7364688094,
+        "opcode": 5705755496,
+        "precompile": 12540528305
+      },
+      "peak_heap_bytes": 140556952,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x000000000000000000000000000000000000000f-blockchain_test-transfer_amount_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 41114623146,
+        "memory": 10271855623,
+        "opcode": 7763404826,
+        "precompile": 17654671129
+      },
+      "peak_heap_bytes": 185822296,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x000000000000000000000000000000000000000f-blockchain_test-transfer_amount_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29694796522,
+        "memory": 7362026249,
+        "opcode": 5705899188,
+        "precompile": 12538190181
+      },
+      "peak_heap_bytes": 140557824,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000010-blockchain_test-transfer_amount_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 41099795598,
+        "memory": 10271060092,
+        "opcode": 7766009918,
+        "precompile": 17664177421
+      },
+      "peak_heap_bytes": 185812816,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000010-blockchain_test-transfer_amount_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29702771892,
+        "memory": 7365529904,
+        "opcode": 5708655994,
+        "precompile": 12545321211
+      },
+      "peak_heap_bytes": 140557448,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000011-blockchain_test-transfer_amount_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 41099876818,
+        "memory": 10275577925,
+        "opcode": 7766353735,
+        "precompile": 17674007225
+      },
+      "peak_heap_bytes": 185817984,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000011-blockchain_test-transfer_amount_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29697009612,
+        "memory": 7363526116,
+        "opcode": 5706796312,
+        "precompile": 12540866912
+      },
+      "peak_heap_bytes": 140555792,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000100-blockchain_test-transfer_amount_0-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 41124376614,
+        "memory": 10285259121,
+        "opcode": 7772314251,
+        "precompile": 17683224959
+      },
+      "peak_heap_bytes": 185817672,
+      "peak_stack_bytes": 60848
+    },
+    "benchmark/compute/scenario/test_transaction_types.py::test_ether_transfers_to_precompile[fork_Amsterdam-precompile_0x0000000000000000000000000000000000000100-blockchain_test-transfer_amount_1-benchmark-gas-value_200M]": {
+      "cost": {
+        "base": 285212672,
+        "main": 29694403690,
+        "memory": 7362685347,
+        "opcode": 5705856057,
+        "precompile": 12535067180
+      },
+      "peak_heap_bytes": 140557376,
+      "peak_stack_bytes": 60848
     }
   },
   "failures": {
